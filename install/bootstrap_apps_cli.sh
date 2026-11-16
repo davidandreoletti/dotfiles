@@ -334,6 +334,7 @@ if is_profile_admin_or_similar; then
 
     # Container setup: colima
     is_cli_priority "optional" && homebrew_brew_install                  "colima"              # Container runtime engine
+    is_cli_priority "optional" && homebrew_brew_install                  "orbstack"            # Container runtime engine (with USB passthrough)
 
     # Container: any
     is_cli_priority "optional" && homebrew_brew_install                  "dive"                # Inspect docker layers
