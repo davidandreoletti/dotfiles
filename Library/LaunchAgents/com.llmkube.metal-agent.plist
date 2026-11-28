@@ -7,19 +7,22 @@
 
     <key>ProgramArguments</key>
     <array>
-        <string>/usr/local/bin/llmkube-metal-agent</string>
+        <string>/opt/Homebrew/bin/llmkube-metal-agent</string>
         <string>--namespace</string>
         <string>generic-aiinference-llmkube</string>
-        <string>--llama-server</string>
-        <string>/opt/homebrew/bin/llama-server</string>
         <string>--port</string>
         <string>9090</string>
         <string>--log-level</string>
         <string>info</string>
+        <!-- Config for this metal node only -->
+        <string>--metal-node</string>
+        <string>davida-laptop-hw0</string>
+        <string>--renew-service-account-token</string>
         <!-- k8s server to receive llmkube inference requests from -->
         <!-- config-llmkube-metal-agent.yaml generated with: bash k8s.git/cluster/kubernetes/apps/base/generic-aiinference-llmkube/llmkube-kubeconfig-upsert.sh -->
         <string>--kubeconfig</string>
-        <string>/Users/davidandreoletti/.kube/config-llmkube-metal-agent.yaml</string>
+        <string>/Users/davidandreoletti/Library/Application Support/llmkube/metal-agent/kubeconfig</string>
+         <string>/Users/davidandreoletti/.kube/config-llmkube-metal-agent.yaml</string>
         <string>--kube-context</string>
         <string>llmkube</string>
         <!-- src: https://github.com/defilantech/LLMKube/blob/53e5090f6a097c380f6106e469ea740041ec66e7/deployment/macos/README.md?plain=1#L1 -->
@@ -51,6 +54,9 @@
         <!-- Fallback inference engine -->
         <string>--runtime</string>
         <string>omlx</string>
+        <!-- Llama server binary -->
+        <string>--llama-server</string>
+        <string>/opt/homebrew/bin/llama-server</string>
         <!-- Non random llama server port -->
         <string>--llama-server-port</string>
         <string>7799</string>
@@ -68,9 +74,10 @@
         <string>3m0s</string>
     </array>
 
+    <key>AssociatedBundleIdentifiers</key>
+    <string>dev.llmkube.metal-agent</string>
     <key>RunAtLoad</key>
     <true/>
-
     <key>KeepAlive</key>
     <dict>
         <key>SuccessfulExit</key>
@@ -83,7 +90,6 @@
          ~/Library/Application Support/llmkube/models. -->
     <key>StandardOutPath</key>
     <string>/Users/davidandreoletti/Library/Logs/llmkube/metal-agent.log</string>
-
     <key>StandardErrorPath</key>
     <string>/Users/davidandreoletti/Library/Logs/llmkube/metal-agent.log</string>
 
