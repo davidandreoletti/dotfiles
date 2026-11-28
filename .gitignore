@@ -315,3 +315,4 @@ Library/Application Support/com.pais.handy/recordings/*
 .config/llmkube/metal-agent/models
 # Random
 .cache
+/.config/htop/htop_history
