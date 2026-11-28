@@ -21,7 +21,7 @@
     "height": -1,
     "keep_annotations": false,
     "lib_tree": {
-      "column_widths": null
+      "column_widths": {}
     },
     "place_as_group": true,
     "place_as_sheet": false,
@@ -46,9 +46,12 @@
     "select_factor": 0.75
   },
   "lib_tree": {
-    "column_widths": null,
+    "column_widths": {},
     "columns": [],
     "open_libs": []
+  },
+  "libraries": {
+    "overrides": {}
   },
   "meta": {
     "version": 0
@@ -56,6 +59,7 @@
   "pcm": {
     "check_for_updates": true,
     "last_download_dir": "",
+    "last_selected_repo_id": "46f88614eade3439",
     "lib_auto_add": true,
     "lib_auto_remove": true,
     "lib_prefix": "PCM_",
@@ -95,15 +99,15 @@
   "system": {
     "check_for_kicad_updates": false,
     "file_history": [
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/efuse_board/protection0.kicad_pro",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/lingh-hitachi-aircon-hw0/electronics/hitachi_aircon_ir_transreceiver/hitachi_aircon_ir_transreceiver.kicad_pro",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/lingh-mosquitto-lamp-hw0/electronics/mosquitto_lamp/mosquitto_lamp.kicad_pro",
       "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/power_hub_usbc_dfp_5v/power_hub_usbc_dfp_5v.kicad_pro",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/project.kicad_pro",
-      "/Users/davidandreoletti/Downloads/KICAD-main/MATRIX PROJECT/MATRIX PROJECT.kicad_pro",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/e2/sparkfun/sparkfun.kicad_pro",
-      "/Users/davidandreoletti/Downloads/SparkFunPowerDeliveryBoardEagleFiles/SparkFun_STUSB4500_USB-PD_1/SparkFun_STUSB4500_USB-PD.kicad_pro",
-      "/Users/davidandreoletti/Downloads/SparkFunPowerDeliveryBoardEagleFiles/SparkFun_STUSB4500_USB-PD/SparkFun_STUSB4500_USB-PD.kicad_pro",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/pam8407/pam8407.kicad_pro",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/sonocotta_hifi_esp32s3/sonocotta_hifi_esp32s3.kicad_pro"
+      "/Users/davidandreoletti/Downloads/5A_Home_Automation-main/5A_Home_Automation.kicad_pro",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/ling-hitachi-aircon-hw0/electronics/hitachi_aircon_ir_transreceiver/hitachi_aircon_ir_transreceiver.kicad_pro",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/ling-hitachi-aircon-hw0/a/hitachi_aircon_ir_transreceiver/hitachi_aircon_ir_transreceiver.kicad_pro",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/ling-hitachi-aircon-hw0/electronics/esp8266_ir.kicad_pro",
+      "/Users/davidandreoletti/Downloads/esp8266_ir.kicad_pro",
+      "/Users/davidandreoletti/Downloads/esp32-faikout/PCB/Faikout/Faikout.kicad_pro"
     ],
     "first_run_shown": false,
     "last_design_block_lib_dir": "/Users/davidandreoletti/Documents/KiCad/10.0/blocks",
@@ -113,12 +117,13 @@
     "last_update_check_time": "2025-12-01T12:29:56",
     "max_undo_items": 0,
     "open_projects": [
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/efuse_board/protection0.kicad_pro"
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/lingh-hitachi-aircon-hw0/electronics/hitachi_aircon_ir_transreceiver/hitachi_aircon_ir_transreceiver.kicad_pro"
     ],
     "show_import_issues": true,
     "units": 1
   },
   "template": {
+    "browsed_path": "",
     "filter": 0,
     "last_used": "/Users/davidandreoletti/Documents/KiCad/10.0/template/default",
     "recent_templates": [
@@ -280,7 +285,7 @@
       "user_grid_y": ""
     },
     "maximized": false,
-    "mru_path": "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/efuse_board/",
+    "mru_path": "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/lingh-hitachi-aircon-hw0/electronics/hitachi_aircon_ir_transreceiver/",
     "perspective": "layout2|name=TopMainToolbar;caption=;state=139596;dir=4;layer=2;row=0;pos=0;prop=100000;bestw=34;besth=243;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=ProjectTree;caption=Project Files;state=1340;dir=4;layer=1;row=0;pos=0;prop=100000;bestw=401;besth=20;minw=250;minh=80;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LocalHistory;caption=Local History;state=2098494;dir=4;layer=1;row=0;pos=1;prop=100000;bestw=20;besth=20;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Editors;caption=Editors;state=508;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=700;besth=590;minw=700;minh=590;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|dock_size(4,2,0)=34|dock_size(4,1,0)=401|dock_size(5,0,0)=700|",
     "pos_x": 49,
     "pos_y": 15,

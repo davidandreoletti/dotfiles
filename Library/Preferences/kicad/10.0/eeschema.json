@@ -56,7 +56,7 @@
     "hierarchy_panel_float_height": 200,
     "hierarchy_panel_float_width": 200,
     "net_nav_panel_docked_size": {
-      "height": 353,
+      "height": 232,
       "width": 236
     },
     "net_nav_panel_float_pos": {
@@ -135,7 +135,7 @@
     "place_as_sheet": false,
     "repeated_placement": false,
     "sash_pos_h": 440,
-    "sash_pos_v": 296,
+    "sash_pos_v": 592,
     "sort_mode": 0,
     "width": 300
   },
@@ -174,6 +174,8 @@
     "export_filename": "",
     "field_widths": {
       "${DNP}": 100,
+      "${EXCLUDE_FROM_BOARD}": 100,
+      "${EXCLUDE_FROM_BOM}": 100,
       "${QUANTITY}": 100,
       "Datasheet": 353,
       "Footprint": 267,
@@ -186,11 +188,13 @@
     "scope": 0,
     "selection_mode": 0,
     "sidebar_collapsed": false,
-    "variant_sash_pos": 500,
+    "variant_sash_pos": 483,
     "width": 1200
   },
   "find_replace": {
     "find_history": [
+      "470",
+      "FL1",
       "Q1",
       "D7",
       "BAT60",
@@ -198,11 +202,9 @@
       "D6",
       "JP2",
       "SW1",
-      "",
-      "SW",
-      "VSNK"
+      ""
     ],
-    "find_string": "Q1",
+    "find_string": "470",
     "match_case": false,
     "match_mode": 0,
     "replace_history": [],
@@ -234,7 +236,7 @@
   },
   "lib_tree": {
     "column_widths": {
-      "Description": 1104,
+      "Description": 366,
       "Item": 300
     },
     "columns": [
@@ -242,14 +244,16 @@
       "Description"
     ],
     "open_libs": [
-      "Amplifier_Buffer",
-      "PCM_4ms_Power-symbol",
-      "power"
+      "PCM_SL_Pin_Headers",
+      "PCM_4ms_Connector",
+      "Connector",
+      "PCM_SL_Connectors",
+      "MCU_Module"
     ]
   },
   "lib_view": {
-    "cmp_list_width": 134,
-    "lib_list_width": 134,
+    "cmp_list_width": 300,
+    "lib_list_width": 200,
     "show_pin_electrical_type": true,
     "window": {
       "aui_state": null,
@@ -307,7 +311,7 @@
       },
       "maximized": true,
       "mru_path": "/Users/davidandreoletti/Documents/KiCad/9.0/projects",
-      "perspective": "layout2|name=TopMainToolbar;caption=;state=139632;dir=1;layer=6;row=0;pos=0;prop=100000;bestw=702;besth=34;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=MsgPanel;caption=;state=131454;dir=3;layer=6;row=0;pos=0;prop=100000;bestw=400;besth=26;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Libraries;caption=;state=1022;dir=4;layer=2;row=0;pos=0;prop=100000;bestw=200;besth=-1;minw=100;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Symbols;caption=;state=1022;dir=4;layer=1;row=0;pos=0;prop=100000;bestw=300;besth=-1;minw=100;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=DrawFrame;caption=;state=1022;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=400;besth=168;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|dock_size(1,6,0)=34|",
+      "perspective": "layout2|name=TopMainToolbar;caption=;state=139632;dir=1;layer=6;row=0;pos=0;prop=100000;bestw=702;besth=34;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=MsgPanel;caption=;state=131452;dir=3;layer=6;row=0;pos=0;prop=100000;bestw=400;besth=26;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Libraries;caption=;state=1020;dir=4;layer=2;row=0;pos=0;prop=100000;bestw=200;besth=-1;minw=100;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Symbols;caption=;state=1020;dir=4;layer=1;row=0;pos=0;prop=100000;bestw=300;besth=-1;minw=100;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=DrawFrame;caption=;state=1020;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=400;besth=168;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|dock_size(1,6,0)=34|dock_size(3,6,0)=26|dock_size(4,2,0)=202|dock_size(4,1,0)=302|dock_size(5,0,0)=402|",
       "pos_x": 240,
       "pos_y": 50,
       "size_x": 1888,
@@ -517,22 +521,22 @@
     "height": 1080,
     "keep_symbol": false,
     "place_all_units": true,
-    "sash_pos_h": 1478,
+    "sash_pos_h": 740,
     "sash_pos_v": 475,
     "sort_mode": 0,
-    "width": 1888
+    "width": 1920
   },
   "system": {
     "file_history": [
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/lingh-hitachi-aircon-hw0/electronics/hitachi_aircon_ir_transreceiver/hitachi_aircon_ir_transreceiver.kicad_sch",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/lingh-mosquitto-lamp-hw0/electronics/mosquitto_lamp/mosquitto_lamp.kicad_sch",
       "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/power_hub_usbc_dfp_5v/power_hub_usbc_dfp_5v.kicad_sch",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/efuse_board/protection0.kicad_sch",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/project.kicad_sch",
-      "/Users/davidandreoletti/Downloads/KICAD-main/MATRIX PROJECT/MATRIX PROJECT.sch",
-      "/Users/davidandreoletti/Downloads/SparkFunPowerDeliveryBoardEagleFiles/SparkFun_STUSB4500_USB-PD_1/SparkFun_STUSB4500_USB-PD.kicad_sch",
-      "/Users/davidandreoletti/Downloads/SparkFunPowerDeliveryBoardEagleFiles/SparkFun_STUSB4500_USB-PD/SparkFun_STUSB4500_USB-PD.kicad_sch",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/usbc_pd_ufp_board.kicad_sch",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/sonocotta_hifi_esp32s3/sonocotta_hifi_esp32s3.kicad_sch",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/pam8407/pam8407.kicad_sch"
+      "/Users/davidandreoletti/Downloads/5A_Home_Automation-main/5A_Home_Automation.kicad_sch",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/ling-hitachi-aircon-hw0/electronics/hitachi_aircon_ir_transreceiver/hitachi_aircon_ir_transreceiver.kicad_sch",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/ling-hitachi-aircon-hw0/electronics/esp8266_ir.kicad_sch",
+      "/Users/davidandreoletti/Downloads/esp8266_ir.kicad_sch",
+      "/Users/davidandreoletti/Downloads/esp32-faikout/PCB/Faikout/Faikout.kicad_sch",
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/efuse_board/protection0.kicad_sch"
     ],
     "first_run_shown": false,
     "last_imperial_units": 5,
@@ -550,7 +554,7 @@
       "cross_hair_mode": 0,
       "fullscreen_cursor": false
     },
-    "display": 1,
+    "display": 0,
     "grid": {
       "axes_enabled": false,
       "fast_grid_1": 1,
@@ -599,11 +603,11 @@
     },
     "maximized": true,
     "mru_path": "",
-    "perspective": "layout2|name=TopMainToolbar;caption=;state=139632;dir=1;layer=6;row=0;pos=0;prop=100000;bestw=1354;besth=34;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=MsgPanel;caption=;state=131452;dir=3;layer=6;row=0;pos=0;prop=100000;bestw=400;besth=26;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=SchematicHierarchy;caption=Schematic Hierarchy;state=2099148;dir=4;layer=3;row=0;pos=2;prop=100000;bestw=240;besth=200;minw=120;minh=60;maxw=-1;maxh=-1;floatx=2214;floaty=73;floatw=200;floath=200|name=PropertiesManager;caption=Properties;state=2099148;dir=4;layer=3;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=300;floath=400|name=SelectionFilter;caption=Selection Filter;state=2098636;dir=4;layer=3;row=0;pos=3;prop=0;bestw=180;besth=-1;minw=180;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=DesignBlocks;caption=Design Blocks;state=2099150;dir=2;layer=3;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=800;floath=600|name=RemoteSymbol;caption=Remote Symbols;state=2099150;dir=2;layer=3;row=0;pos=3;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=80;floaty=220;floatw=800;floath=600|name=NetNavigator;caption=Net Navigator;state=2099148;dir=4;layer=3;row=0;pos=1;prop=100000;bestw=240;besth=200;minw=120;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=200;floath=200|name=LeftToolbar;caption=;state=139596;dir=4;layer=2;row=0;pos=0;prop=100000;bestw=34;besth=348;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=RightToolbar;caption=;state=139596;dir=2;layer=2;row=0;pos=0;prop=100000;bestw=34;besth=810;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=DrawFrame;caption=;state=1020;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=400;besth=168;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Search;caption=Search;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=100;minw=180;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=480;floath=200|dock_size(3,6,0)=26|dock_size(4,3,0)=242|dock_size(5,0,0)=402|dock_size(1,6,0)=34|dock_size(4,2,0)=34|dock_size(2,2,0)=34|",
-    "pos_x": 1817,
-    "pos_y": 70,
-    "size_x": 2560,
-    "size_y": 1440,
+    "perspective": "layout2|name=TopMainToolbar;caption=;state=139632;dir=1;layer=6;row=0;pos=0;prop=100000;bestw=1354;besth=34;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=MsgPanel;caption=;state=131452;dir=3;layer=6;row=0;pos=0;prop=100000;bestw=400;besth=26;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=SchematicHierarchy;caption=Schematic Hierarchy;state=2099148;dir=4;layer=3;row=0;pos=2;prop=100000;bestw=240;besth=200;minw=120;minh=60;maxw=-1;maxh=-1;floatx=294;floaty=73;floatw=200;floath=200|name=PropertiesManager;caption=Properties;state=2099148;dir=4;layer=3;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=300;floath=400|name=SelectionFilter;caption=Selection Filter;state=2098636;dir=4;layer=3;row=0;pos=3;prop=0;bestw=180;besth=-1;minw=180;minh=90;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=DesignBlocks;caption=Design Blocks;state=2099150;dir=2;layer=3;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=800;floath=600|name=RemoteSymbol;caption=Remote Symbols;state=2099150;dir=2;layer=3;row=0;pos=3;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=80;floaty=220;floatw=800;floath=600|name=NetNavigator;caption=Net Navigator;state=2099148;dir=4;layer=3;row=0;pos=1;prop=100000;bestw=240;besth=200;minw=120;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=200;floath=200|name=LeftToolbar;caption=;state=139596;dir=4;layer=2;row=0;pos=0;prop=100000;bestw=34;besth=348;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=RightToolbar;caption=;state=139596;dir=2;layer=2;row=0;pos=0;prop=100000;bestw=34;besth=810;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=DrawFrame;caption=;state=1020;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=400;besth=168;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=Search;caption=Search;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=100;minw=180;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=480;floath=200|dock_size(3,6,0)=26|dock_size(4,3,0)=242|dock_size(5,0,0)=402|dock_size(1,6,0)=34|dock_size(4,2,0)=34|dock_size(2,2,0)=34|",
+    "pos_x": 49,
+    "pos_y": 25,
+    "size_x": 1920,
+    "size_y": 1080,
     "zoom_factors": [
       0.05,
       0.07,

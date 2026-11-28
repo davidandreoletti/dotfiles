@@ -151,13 +151,14 @@
   },
   "find_replace": {
     "find_history": [
+      "FL1",
       "VIN",
       "aou",
       "REN1",
       "COUT",
       "COUNT"
     ],
-    "find_string": "VIN",
+    "find_string": "FL1",
     "match_case": false,
     "match_mode": 0,
     "replace_history": [],
@@ -541,6 +542,9 @@
     "highlight_factor": 0.5,
     "select_factor": 0.75
   },
+  "import": {
+    "keep_kicad_layer_names": false
+  },
   "import_graphics": {
     "dxf_units": 0,
     "fix_discontinuities": true,
@@ -565,7 +569,7 @@
       "Description"
     ],
     "open_libs": [
-      "PirateLogo"
+      "PCM_SL_Devices"
     ]
   },
   "meta": {
@@ -675,15 +679,15 @@
   },
   "system": {
     "file_history": [
+      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/lingh-hitachi-aircon-hw0/electronics/hitachi_aircon_ir_transreceiver/hitachi_aircon_ir_transreceiver.kicad_pcb",
       "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/power_hub_usbc_dfp_5v/power_hub_usbc_dfp_5v.kicad_pcb",
+      "/Users/davidandreoletti/Downloads/esp32-faikout/PCB/Faikout/Faikout.kicad_pcb",
       "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/efuse_board/protection0.kicad_pcb",
       "/Users/davidandreoletti/Downloads/KICAD-main/MATRIX PROJECT/MATRIX PROJECT.kicad_pcb",
       "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/e2/sparkfun/sparkfun.kicad_pcb",
       "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/project.kicad_pcb",
       "/Users/davidandreoletti/Downloads/SparkFunPowerDeliveryBoardEagleFiles/SparkFun_STUSB4500_USB-PD_1/SparkFun_STUSB4500_USB-PD.kicad_pcb",
-      "/Users/davidandreoletti/Downloads/SparkFunPowerDeliveryBoardEagleFiles/SparkFun_STUSB4500_USB-PD/SparkFun_STUSB4500_USB-PD.kicad_pcb",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/pam8407/pam8407.kicad_pcb",
-      "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/sonocotta_hifi_esp32s3/sonocotta_hifi_esp32s3.kicad_pcb"
+      "/Users/davidandreoletti/Downloads/SparkFunPowerDeliveryBoardEagleFiles/SparkFun_STUSB4500_USB-PD/SparkFun_STUSB4500_USB-PD.kicad_pcb"
     ],
     "first_run_shown": false,
     "last_footprint3d_dir": "/Applications/KiCad/KiCad.app/Contents/SharedSupport/3dmodels/",
@@ -871,7 +875,7 @@
     },
     "maximized": false,
     "mru_path": "/Users/davidandreoletti/Downloads/SparkFunPowerDeliveryBoardEagleFiles",
-    "perspective": "layout2|name=TopMainToolbar;caption=;state=139632;dir=1;layer=6;row=0;pos=0;prop=100000;bestw=1144;besth=34;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=TopAuxToolbar;caption=;state=139632;dir=1;layer=5;row=0;pos=0;prop=100000;bestw=1091;besth=34;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=MsgPanel;caption=;state=131452;dir=3;layer=6;row=0;pos=0;prop=100000;bestw=400;besth=26;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LeftToolbar;caption=;state=139596;dir=4;layer=3;row=0;pos=0;prop=100000;bestw=34;besth=622;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=RightToolbar;caption=;state=139596;dir=2;layer=3;row=0;pos=0;prop=100000;bestw=34;besth=819;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LayersManager;caption=Appearance;state=1532;dir=2;layer=4;row=0;pos=0;prop=100000;bestw=200;besth=-1;minw=200;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=220;floath=480|name=SelectionFilter;caption=Selection Filter;state=1532;dir=2;layer=4;row=0;pos=1;prop=0;bestw=209;besth=-1;minw=209;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=209;floath=106|name=DesignBlocks;caption=Design Blocks;state=2099150;dir=2;layer=5;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=800;floath=600|name=PropertiesManager;caption=Properties;state=2098686;dir=4;layer=5;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=300;floath=200|name=DrawFrame;caption=;state=1020;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=400;besth=168;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=NetInspector;caption=Net Inspector;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=300;floath=200|name=Search;caption=Search;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=100;minw=180;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=480;floath=200|dock_size(3,6,0)=26|dock_size(2,4,0)=209|dock_size(5,0,0)=402|dock_size(1,6,0)=34|dock_size(1,5,0)=34|dock_size(4,3,0)=34|dock_size(2,3,0)=34|",
+    "perspective": "layout2|name=TopMainToolbar;caption=;state=139632;dir=1;layer=6;row=0;pos=0;prop=100000;bestw=1144;besth=34;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=TopAuxToolbar;caption=;state=139632;dir=1;layer=5;row=0;pos=0;prop=100000;bestw=1091;besth=34;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=MsgPanel;caption=;state=131452;dir=3;layer=6;row=0;pos=0;prop=100000;bestw=400;besth=26;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LeftToolbar;caption=;state=139596;dir=4;layer=3;row=0;pos=0;prop=100000;bestw=34;besth=622;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=RightToolbar;caption=;state=139596;dir=2;layer=3;row=0;pos=0;prop=100000;bestw=34;besth=819;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=LayersManager;caption=Appearance;state=1532;dir=2;layer=4;row=0;pos=0;prop=100000;bestw=200;besth=-1;minw=200;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=220;floath=480|name=SelectionFilter;caption=Selection Filter;state=1532;dir=2;layer=4;row=0;pos=1;prop=0;bestw=209;besth=-1;minw=209;minh=122;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=209;floath=106|name=DesignBlocks;caption=Design Blocks;state=2099150;dir=2;layer=5;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=50;floaty=200;floatw=800;floath=600|name=PropertiesManager;caption=Properties;state=2098686;dir=4;layer=5;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=300;floath=200|name=DrawFrame;caption=;state=1020;dir=5;layer=0;row=0;pos=0;prop=100000;bestw=400;besth=168;minw=-1;minh=-1;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=-1;floath=-1|name=NetInspector;caption=Net Inspector;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=300;besth=200;minw=240;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=300;floath=200|name=Search;caption=Search;state=2098686;dir=3;layer=0;row=0;pos=0;prop=100000;bestw=180;besth=100;minw=180;minh=60;maxw=-1;maxh=-1;floatx=-1;floaty=-1;floatw=480;floath=200|dock_size(3,6,0)=26|dock_size(2,4,0)=209|dock_size(5,0,0)=402|dock_size(1,6,0)=34|dock_size(1,5,0)=34|dock_size(4,3,0)=34|dock_size(2,3,0)=34|",
     "pos_x": 40,
     "pos_y": 8,
     "size_x": 1872,

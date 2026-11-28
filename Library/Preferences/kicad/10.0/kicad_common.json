@@ -35,32 +35,32 @@
         "wxPanel_0wxAuiNotebook_0": "Project Specific Libraries *",
         "wxPanel_0wxAuiNotebook_0wxPanel_0wxGrid_0": "0 1 3 4 5 6 7",
         "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0": "0 1 3 4 5 6 7",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0": "${KIPRJMOD}/3rd_party/kicad-library.git/footprints/piratelogo.pretty",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "${KIPRJMOD}/3rd_party/kicad-library.git/footprints/piratelogo.pretty",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxTextCtrl_0": "PirateLogo",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0": "${KIPRJMOD}/third_party",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "${KIPRJMOD}/third_party",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxTextCtrl_0": "MOV-10D561K",
         "wxPanel_0wxGrid_0": "0 1"
       },
       "*Footprint Properties": {
         "__geometry": {
           "h": 659,
           "w": 868,
-          "x": 388,
-          "y": 207
+          "x": 1104,
+          "y": 209
         },
-        "wxNotebook_0": "General",
+        "wxNotebook_0": "3D Models",
         "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0": "0 1 2 3 4 5 7",
         "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxBitmapComboBox_0": 6,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_0": false,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_0": 0,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxComboBox_0": "0",
-        "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_0": 88000000,
-        "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_1": 83500000,
+        "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_0": 124090000,
+        "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_1": 43250000,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_2": "",
-        "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_0": true,
+        "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_0": false,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_1": false,
-        "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_2": true,
+        "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_2": false,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_3": false,
-        "wxNotebook_0wxPanel_0wxStaticBox_2wxChoice_0": 2,
+        "wxNotebook_0wxPanel_0wxStaticBox_2wxChoice_0": 0,
         "wxNotebook_0wxPanel_1wxStaticBox_0wxCheckBox_0": false,
         "wxNotebook_0wxPanel_1wxStaticBox_0wxChoice_0": 0,
         "wxNotebook_0wxPanel_1wxStaticBox_0wxStaticBox_0wxGrid_0": "0",
@@ -79,15 +79,15 @@
         "wxNotebook_0wxPanel_2wxStaticBox_1wxCheckBox_0": false,
         "wxNotebook_0wxPanel_3wxSplitterWindow_0": 112,
         "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_0wxGrid_0": "0 1 2",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_0": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_1": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_2": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_0": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_1": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_2": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_0": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_1": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_2": "",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_0": "1.0000",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_1": "1.0000",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_2": "1.0000",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_0": "0.00°",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_1": "0.00°",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_2": "0.00°",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_0": "0.000000 mm",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_1": "0.000000 mm",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_2": "0.000000 mm",
         "wxNotebook_0wxPanel_3wxStaticBox_0wxChoice_0": 0,
         "wxNotebook_0wxPanel_3wxStaticBox_1wxGrid_0": "0",
         "wxNotebook_0wxPanel_3wxStaticBox_2wxCheckBox_0": false,
@@ -105,7 +105,7 @@
         "wxNotebook_0wxPanel_5wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_0": "",
         "wxNotebook_0wxPanel_5wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_1": "",
         "wxNotebook_0wxPanel_5wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_2": "",
-        "wxTextCtrl_0": "PirateLogo:PirateLogo"
+        "wxTextCtrl_0": "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P10.16mm_Horizontal"
       },
       "*Library Symbol Properties": {
         "__geometry": {
@@ -237,64 +237,64 @@
         "__geometry": {
           "h": 447,
           "w": 898,
-          "x": 602,
-          "y": 433
+          "x": 869,
+          "y": 467
         },
         "wxStaticBox_0wxGrid_0": "0 1 2 3 4 5 6 7",
-        "wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0": "./sonocotta_hifi_esp32s3/sonocotta_hifi_esp32s3.kicad_sch",
-        "wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "./sonocotta_hifi_esp32s3/sonocotta_hifi_esp32s3.kicad_sch",
-        "wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "Sonocotta Hifi ESP32S3",
+        "wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0": "SimpleRobot_AHT20_BMP280.kicad_sch",
+        "wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "SimpleRobot_AHT20_BMP280.kicad_sch",
+        "wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "SimpleRobot_AHT20_BMP280",
         "wxStaticBox_1wxCheckBox_0": false,
-        "wxStaticBox_1wxCheckBox_1": false,
-        "wxStaticBox_1wxCheckBox_2": false,
+        "wxStaticBox_1wxCheckBox_1": true,
+        "wxStaticBox_1wxCheckBox_2": true,
         "wxStaticBox_1wxCheckBox_3": false,
-        "wxStaticBox_1wxTextCtrl_0": "6",
+        "wxStaticBox_1wxTextCtrl_0": "2",
         "wxStaticBox_2wxTextCtrl_0": 1524
       },
       "*Symbol Libraries": {
         "__geometry": {
           "h": 675,
-          "w": 1247,
+          "w": 1010,
           "x": 470,
           "y": 202
         },
         "wxPanel_0wxAuiNotebook_0": "Project Specific Libraries *",
         "wxPanel_0wxAuiNotebook_0wxPanel_0wxGrid_0": "0 1 2 3 4 5 6 7",
         "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0": "0 1 2 3 4 5 6 7",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0": "${KIPRJMOD}/3rd_party/STL6P3LLH6/STL6P3LLH6.kicad_sym",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "${KIPRJMOD}/3rd_party/STL6P3LLH6/STL6P3LLH6.kicad_sym",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxTextCtrl_0": "TS-1088-AR02016",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0": "${KIPRJMOD}/third_party/AHT20/AHT20.kicad_sym",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "${KIPRJMOD}/third_party/AHT20/AHT20.kicad_sym",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxTextCtrl_0": "AHT20",
         "wxPanel_0wxGrid_0": "0 1"
       },
       "*Symbol Properties": {
         "__geometry": {
-          "h": 564,
+          "h": 833,
           "w": 1014,
-          "x": 542,
-          "y": 306
+          "x": 766,
+          "y": 247
         },
         "wxNotebook_0": "General",
         "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0": "0 1 2 3 4 5 6 7",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0": "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "Jumper:SolderJumper-3_P1.3mm_Bridged12_Pad1.0x1.5mm",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "JP4",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_1": "Field17",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_2": "C1974707",
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0": "PCM_SL_Devices:Glass_Fuse_Socket",
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "PCM_SL_Devices:Glass_Fuse_Socket",
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "C3",
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_1": "Field6",
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_2": "C209907",
         "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_0": true,
-        "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_1": false,
+        "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_1": true,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_0": -1,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_1": -1,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_2": 2,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_3": 0,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_0": false,
-        "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_1": true,
+        "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_1": false,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_2": false,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_3": false,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_4": false,
         "wxNotebook_0wxPanel_1wxGrid_0": "0 1 2 3 4",
         "wxNotebook_0wxPanel_2wxCheckBox_0": false,
         "wxNotebook_0wxPanel_2wxGrid_0": "0 1",
-        "wxTextCtrl_0": "Jumper:SolderJumper_3_Bridged12"
+        "wxTextCtrl_0": "PCM_SL_Capacitors:220uF_16V"
       },
       "3D Export": {
         "__geometry": {
@@ -329,8 +329,8 @@
         "__geometry": {
           "h": 538,
           "w": 715,
-          "x": 2842,
-          "y": 451
+          "x": 602,
+          "y": 271
         },
         "wxPanel_0wxStaticBox_0wxCheckBox_0": true,
         "wxPanel_0wxStaticBox_0wxCheckBox_1": true,
@@ -804,11 +804,46 @@
         "wxTextCtrl_2": "PirateLogo:PirateLogo",
         "wxTextCtrl_3": ""
       },
+      "Change Symbols": {
+        "__geometry": {
+          "h": 669,
+          "w": 881,
+          "x": 403,
+          "y": 183
+        },
+        "wxPanel_2wxStaticBox_0wxCheckBox_0": true,
+        "wxPanel_2wxStaticBox_0wxCheckBox_1": true,
+        "wxPanel_2wxStaticBox_0wxCheckBox_2": true,
+        "wxPanel_2wxStaticBox_0wxCheckBox_3": true,
+        "wxPanel_2wxStaticBox_0wxCheckBox_4": true,
+        "wxPanel_2wxStaticBox_0wxHtmlWindow_0": 0,
+        "wxRadioButton_0": false,
+        "wxRadioButton_1": true,
+        "wxRadioButton_2": false,
+        "wxRadioButton_3": false,
+        "wxRadioButton_4": false,
+        "wxStaticBox_1wxCheckBox_0": false,
+        "wxStaticBox_1wxCheckBox_1": false,
+        "wxStaticBox_1wxCheckBox_10": true,
+        "wxStaticBox_1wxCheckBox_11": false,
+        "wxStaticBox_1wxCheckBox_2": true,
+        "wxStaticBox_1wxCheckBox_3": true,
+        "wxStaticBox_1wxCheckBox_4": true,
+        "wxStaticBox_1wxCheckBox_5": true,
+        "wxStaticBox_1wxCheckBox_6": true,
+        "wxStaticBox_1wxCheckBox_7": true,
+        "wxStaticBox_1wxCheckBox_8": true,
+        "wxStaticBox_1wxCheckBox_9": true,
+        "wxTextCtrl_0": "R3",
+        "wxTextCtrl_1": "100",
+        "wxTextCtrl_2": "Local:R",
+        "wxTextCtrl_3": "PCM_SL_Resistors:100ohm"
+      },
       "Choose Power Symbol": {
         "__geometry": {
           "h": 1080,
-          "w": 1888,
-          "x": 32,
+          "w": 1920,
+          "x": 0,
           "y": 0
         },
         "wxCheckBox_0": false,
@@ -816,20 +851,20 @@
         "wxPanel_0wxSplitterWindow_0": 475,
         "wxPanel_0wxSplitterWindow_0wxPanel_0wxHtmlWindow_0": 0,
         "wxPanel_0wxSplitterWindow_0wxSplitterWindow_0": 1247,
-        "wxPanel_0wxSplitterWindow_0wxSplitterWindow_0wxPanel_0wxPanel_0wxSearchCtrl_0": ""
+        "wxPanel_0wxSplitterWindow_0wxSplitterWindow_0wxPanel_0wxPanel_0wxSearchCtrl_0": "AC"
       },
       "Choose Symbol": {
         "__geometry": {
           "h": 1080,
-          "w": 1888,
-          "x": 2256,
-          "y": 180
+          "w": 1920,
+          "x": 0,
+          "y": 0
         },
         "wxCheckBox_0": false,
         "wxCheckBox_1": true,
-        "wxPanel_0wxSplitterWindow_0": 1478,
+        "wxPanel_0wxSplitterWindow_0": 740,
         "wxPanel_0wxSplitterWindow_0wxPanel_0wxPanel_0wxHtmlWindow_0": 0,
-        "wxPanel_0wxSplitterWindow_0wxPanel_0wxPanel_0wxSearchCtrl_0": "",
+        "wxPanel_0wxSplitterWindow_0wxPanel_0wxPanel_0wxSearchCtrl_0": "pin header",
         "wxPanel_0wxSplitterWindow_0wxPanel_1wxPanel_1wxOwnerDrawnComboBox_0": 0
       },
       "Cleanup Tracks and Vias": {
@@ -926,7 +961,7 @@
         },
         "wxBookCtrlBase_0wxPanel_0wxNotebook_0": "Tests Running...",
         "wxBookCtrlBase_0wxPanel_0wxNotebook_0wxPanel_0wxHtmlWindow_0": 18,
-        "wxBookCtrlBase_0wxPanel_1wxNotebook_0": "Violations (1)",
+        "wxBookCtrlBase_0wxPanel_1wxNotebook_0": "Violations (8)",
         "wxCheckBox_0": true,
         "wxCheckBox_1": true,
         "wxCheckBox_2": true,
@@ -974,8 +1009,8 @@
         "__geometry": {
           "h": 268,
           "w": 715,
-          "x": 2842,
-          "y": 586
+          "x": 602,
+          "y": 406
         },
         "wxCheckBox_0": true,
         "wxCheckBox_1": false,
@@ -985,10 +1020,10 @@
         "wxChoice_0": -1,
         "wxOwnerDrawnComboBox_0": 0,
         "wxOwnerDrawnComboBox_0wxTextCtrl_0": "Default Font",
-        "wxTextCtrl_0": "J1",
+        "wxTextCtrl_0": "D3",
         "wxTextCtrl_1": 12700,
-        "wxTextCtrl_2": 825500,
-        "wxTextCtrl_3": 292099
+        "wxTextCtrl_2": 2057400,
+        "wxTextCtrl_3": 444499
       },
       "Edit Sheetfile Field": {
         "__geometry": {
@@ -1072,8 +1107,8 @@
         "__geometry": {
           "h": 278,
           "w": 715,
-          "x": 2842,
-          "y": 581
+          "x": 602,
+          "y": 401
         },
         "wxCheckBox_0": true,
         "wxCheckBox_1": false,
@@ -1085,23 +1120,31 @@
         "wxOwnerDrawnComboBox_0wxTextCtrl_0": "Default Font",
         "wxTextCtrl_0": "",
         "wxTextCtrl_1": 12700,
-        "wxTextCtrl_2": 2298700,
-        "wxTextCtrl_3": 469899
+        "wxTextCtrl_2": 1371600,
+        "wxTextCtrl_3": 520700
       },
       "Electrical Rules Checker": {
         "__geometry": {
           "h": 701,
           "w": 1145,
-          "x": 403,
-          "y": 190
+          "x": 593,
+          "y": 141
         },
         "wxBookCtrlBase_0wxPanel_0wxNotebook_0": "Tests Running...",
         "wxBookCtrlBase_0wxPanel_0wxNotebook_0wxPanel_0wxHtmlWindow_0": 0,
-        "wxBookCtrlBase_0wxPanel_1wxNotebook_0": "Violations (4)",
+        "wxBookCtrlBase_0wxPanel_1wxNotebook_0": "Violations (0)",
         "wxCheckBox_0": true,
         "wxCheckBox_1": true,
         "wxCheckBox_2": true,
-        "wxCheckBox_3": true
+        "wxCheckBox_3": false
+      },
+      "Exclusion Comment": {
+        "__geometry": {
+          "h": 113,
+          "w": 720,
+          "x": 625,
+          "y": 509
+        }
       },
       "Export 3D Model": {
         "__geometry": {
@@ -1185,10 +1228,10 @@
       },
       "Find": {
         "__geometry": {
-          "h": 224,
+          "h": 233,
           "w": 608,
-          "x": 2896,
-          "y": 608
+          "x": 672,
+          "y": 423
         },
         "wxCheckBox_0": false,
         "wxCheckBox_1": false,
@@ -1199,6 +1242,7 @@
         "wxCheckBox_6": false,
         "wxCheckBox_7": false,
         "wxCheckBox_8": false,
+        "wxCheckBox_9": true,
         "wxComboBox_0": "PWR_FLAG",
         "wxComboBox_1": "",
         "wxRadioButton_0": false,
@@ -1233,15 +1277,15 @@
         "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0": "0 1 2 3 4 5 7",
         "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_0": false,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_0": 0,
-        "wxNotebook_0wxPanel_0wxStaticBox_1wxComboBox_0": "-90",
-        "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_0": 49500000,
-        "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_1": 87125000,
+        "wxNotebook_0wxPanel_0wxStaticBox_1wxComboBox_0": "0",
+        "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_0": 130750000,
+        "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_1": 52500000,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxTextCtrl_2": "",
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_0": false,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_1": false,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_2": false,
         "wxNotebook_0wxPanel_0wxStaticBox_2wxCheckBox_3": false,
-        "wxNotebook_0wxPanel_0wxStaticBox_2wxChoice_0": 1,
+        "wxNotebook_0wxPanel_0wxStaticBox_2wxChoice_0": 0,
         "wxNotebook_0wxPanel_1wxStaticBox_0wxCheckBox_0": false,
         "wxNotebook_0wxPanel_1wxStaticBox_0wxChoice_0": 0,
         "wxNotebook_0wxPanel_1wxStaticBox_0wxStaticBox_0wxGrid_0": "0",
@@ -1260,15 +1304,15 @@
         "wxNotebook_0wxPanel_2wxStaticBox_1wxCheckBox_0": false,
         "wxNotebook_0wxPanel_3wxSplitterWindow_0": 112,
         "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_0wxGrid_0": "0 1 2",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_0": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_1": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_2": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_0": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_1": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_2": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_0": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_1": "",
-        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_2": "",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_0": "1.0000",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_1": "1.0000",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_0wxTextCtrl_2": "1.0000",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_0": "0.00°",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_1": "0.00°",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_1wxTextCtrl_2": "0.00°",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_0": "0.000000 mm",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_1": "0.000000 mm",
+        "wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_2": "0.000000 mm",
         "wxNotebook_0wxPanel_3wxStaticBox_0wxChoice_0": 0,
         "wxNotebook_0wxPanel_3wxStaticBox_1wxGrid_0": "0",
         "wxNotebook_0wxPanel_3wxStaticBox_2wxCheckBox_0": false,
@@ -1286,7 +1330,7 @@
         "wxNotebook_0wxPanel_5wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_0": "",
         "wxNotebook_0wxPanel_5wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_1": "",
         "wxNotebook_0wxPanel_5wxSplitterWindow_0wxPanel_1wxPanel_0wxStaticBox_2wxTextCtrl_2": "",
-        "wxTextCtrl_0": "ESDA25P35-1U1M:TVS_ESDA25P35-1U1M"
+        "wxTextCtrl_0": "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm"
       },
       "Footprint Reference Properties": {
         "__geometry": {
@@ -1428,8 +1472,8 @@
         "__geometry": {
           "h": 446,
           "w": 906,
-          "x": 651,
-          "y": 501
+          "x": 830,
+          "y": 70
         },
         "wxCheckBox_0": false,
         "wxComboCtrl_0": "",
@@ -1451,7 +1495,7 @@
         "wxStaticBox_2wxOwnerDrawnComboBox_0": 0,
         "wxStaticBox_2wxOwnerDrawnComboBox_0wxTextCtrl_0": "Default Font",
         "wxStaticBox_2wxTextCtrl_0": 12700,
-        "wxTextCtrl_0": "USB-C",
+        "wxTextCtrl_0": "",
         "wxTextCtrl_1": ""
       },
       "Junction Properties": {
@@ -1471,10 +1515,11 @@
           "y": 392
         },
         "wxCheckBox_0": false,
-        "wxComboCtrl_0": "",
+        "wxComboCtrl_0": "INOUT_GND",
         "wxComboCtrl_0wxPopupTransientWindow_0wxPanel_0wxTextCtrl_0": "",
-        "wxComboCtrl_0wxTextCtrl_0": "",
+        "wxComboCtrl_0wxTextCtrl_0": "INOUT_GND",
         "wxStaticBox_0wxGrid_0": "0 1 2 3 4 5 6 7",
+        "wxStaticBox_0wxGrid_0wxWindow_3wxComboBox_0": "",
         "wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "et Class",
         "wxStaticBox_1wxRadioButton_0": false,
         "wxStaticBox_1wxRadioButton_1": false,
@@ -1509,6 +1554,15 @@
           "y": 415
         },
         "wxGrid_0": "0 1"
+      },
+      "Messages": {
+        "__geometry": {
+          "h": 440,
+          "w": 660,
+          "x": 654,
+          "y": 327
+        },
+        "wxHtmlWindow_0": 0
       },
       "New Simulation Tab": {
         "__geometry": {
@@ -1592,6 +1646,16 @@
         "wxNotebook_0wxPanel_1wxTextCtrl_7": "30",
         "wxNotebook_0wxPanel_1wxTextCtrl_8": "45",
         "wxNotebook_0wxPanel_1wxTextCtrl_9": "70"
+      },
+      "Options for Library 'TSAL6200'": {
+        "__geometry": {
+          "h": 423,
+          "w": 742,
+          "x": 604,
+          "y": 328
+        },
+        "wxStaticBox_0wxGrid_0": "0 1",
+        "wxStaticBox_1wxHtmlWindow_0": 0
       },
       "Pad Properties": {
         "__geometry": {
@@ -1687,8 +1751,8 @@
         "__geometry": {
           "h": 598,
           "w": 887,
-          "x": 2756,
-          "y": 421
+          "x": 516,
+          "y": 241
         },
         "wxCheckBox_0": true,
         "wxCheckBox_1": false,
@@ -1716,12 +1780,34 @@
         "wxTextCtrl_15": "",
         "wxTextCtrl_2": "",
         "wxTextCtrl_3": "",
-        "wxTextCtrl_4": "${MYREVISION}",
-        "wxTextCtrl_5": "${MYTITLE}",
+        "wxTextCtrl_4": "",
+        "wxTextCtrl_5": "Mosquitto Lamp D-MKHP5",
         "wxTextCtrl_6": "",
         "wxTextCtrl_7": "",
         "wxTextCtrl_8": "",
         "wxTextCtrl_9": ""
+      },
+      "Pin Properties": {
+        "__geometry": {
+          "h": 428,
+          "w": 628,
+          "x": 646,
+          "y": 326
+        },
+        "wxBitmapComboBox_0": 1,
+        "wxBitmapComboBox_1": 0,
+        "wxBitmapComboBox_2": 1,
+        "wxCheckBox_0": false,
+        "wxCheckBox_1": false,
+        "wxCheckBox_2": true,
+        "wxGenericCollapsiblePane_0wxPanel_0wxGrid_0": "0 1 2",
+        "wxTextCtrl_0": "D6/GPIO12",
+        "wxTextCtrl_1": "3",
+        "wxTextCtrl_2": 101600,
+        "wxTextCtrl_3": -25400,
+        "wxTextCtrl_4": 25400,
+        "wxTextCtrl_5": 12700,
+        "wxTextCtrl_6": 12700
       },
       "Plugin And Content Manager": {
         "__geometry": {
@@ -1730,17 +1816,17 @@
           "x": 514,
           "y": 268
         },
-        "wxNotebook_0": "Installed (6)",
+        "wxNotebook_0": "Repository (150)",
         "wxNotebook_0wxPanel_0wxChoice_0": 0,
-        "wxNotebook_0wxPanel_0wxNotebook_0": "Plugins (68)",
+        "wxNotebook_0wxPanel_0wxNotebook_0": "Plugins (104)",
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_0wxSplitterWindow_0": 434,
-        "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_0wxSplitterWindow_0wxPanel_0wxScrolledWindow_0": 0,
+        "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_0wxSplitterWindow_0wxPanel_0wxScrolledWindow_0": 51,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_0wxSplitterWindow_0wxPanel_0wxSearchCtrl_0": "Simple Library",
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_0wxSplitterWindow_0wxPanel_1wxScrolledWindow_0": 0,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_0wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxCheckBox_0": false,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_0wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxGrid_0": "0 1 2 3 4",
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_0wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxHtmlWindow_0": 0,
-        "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_1wxSplitterWindow_0": 434,
+        "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_1wxSplitterWindow_0": 446,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_1wxSplitterWindow_0wxPanel_0wxScrolledWindow_0": 0,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_1wxSplitterWindow_0wxPanel_0wxSearchCtrl_0": "",
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_1wxSplitterWindow_0wxPanel_1wxScrolledWindow_0": 0,
@@ -1749,7 +1835,7 @@
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_1wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxHtmlWindow_0": 0,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_2wxSplitterWindow_0": 434,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_2wxSplitterWindow_0wxPanel_0wxScrolledWindow_0": 0,
-        "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_2wxSplitterWindow_0wxPanel_0wxSearchCtrl_0": "jlcp",
+        "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_2wxSplitterWindow_0wxPanel_0wxSearchCtrl_0": "capa",
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_2wxSplitterWindow_0wxPanel_1wxScrolledWindow_0": 0,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_2wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxCheckBox_0": false,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_2wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxGrid_0": "0 1 2 3 4",
@@ -1761,7 +1847,7 @@
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxCheckBox_0": false,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxGrid_0": "0 1 2 3 4",
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_3wxSplitterWindow_0wxPanel_1wxScrolledWindow_0wxHtmlWindow_0": 0,
-        "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_4wxSplitterWindow_0": 434,
+        "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_4wxSplitterWindow_0": 446,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_4wxSplitterWindow_0wxPanel_0wxScrolledWindow_0": 0,
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_4wxSplitterWindow_0wxPanel_0wxSearchCtrl_0": "",
         "wxNotebook_0wxPanel_0wxNotebook_0wxPanel_4wxSplitterWindow_0wxPanel_1wxScrolledWindow_0": 0,
@@ -2022,7 +2108,11 @@
         "wxPanel_0wxScrolledWindow_0": 0,
         "wxPanel_1wxChoice_0": 0,
         "wxPanel_1wxScrolledWindow_0": 0,
-        "wxPanel_1wxSearchCtrl_0": ""
+        "wxPanel_1wxSearchCtrl_0": "",
+        "wxSplitterWindow_0": 371,
+        "wxSplitterWindow_0wxPanel_0wxChoice_0": 0,
+        "wxSplitterWindow_0wxPanel_0wxScrolledWindow_0": 0,
+        "wxSplitterWindow_0wxPanel_0wxSearchCtrl_0": ""
       },
       "Rectangle Properties": {
         "__geometry": {
@@ -2032,26 +2122,26 @@
           "y": 207
         },
         "wxBitmapComboBox_0": 0,
-        "wxBitmapComboBox_1": 6,
+        "wxBitmapComboBox_1": 10,
         "wxCheckBox_0": false,
         "wxCheckBox_1": false,
         "wxCheckBox_2": false,
-        "wxChoice_0": 0,
+        "wxChoice_0": 1,
         "wxComboCtrl_0": "<no net>",
         "wxComboCtrl_0wxPopupTransientWindow_0wxPanel_0wxTextCtrl_0": "",
         "wxNotebook_0": "By Corner and Size",
-        "wxNotebook_0wxPanel_0wxTextCtrl_0": 38000000,
-        "wxNotebook_0wxPanel_0wxTextCtrl_1": 81500000,
-        "wxNotebook_0wxPanel_0wxTextCtrl_2": 47000000,
-        "wxNotebook_0wxPanel_0wxTextCtrl_3": 92000000,
-        "wxNotebook_0wxPanel_1wxTextCtrl_0": 38000000,
-        "wxNotebook_0wxPanel_1wxTextCtrl_1": 81500000,
-        "wxNotebook_0wxPanel_1wxTextCtrl_2": 9000000,
-        "wxNotebook_0wxPanel_1wxTextCtrl_3": 10500000,
-        "wxNotebook_0wxPanel_2wxTextCtrl_0": 42500000,
-        "wxNotebook_0wxPanel_2wxTextCtrl_1": 86750000,
-        "wxNotebook_0wxPanel_2wxTextCtrl_2": 9000000,
-        "wxNotebook_0wxPanel_2wxTextCtrl_3": 10500000,
+        "wxNotebook_0wxPanel_0wxTextCtrl_0": 123000000,
+        "wxNotebook_0wxPanel_0wxTextCtrl_1": 41250000,
+        "wxNotebook_0wxPanel_0wxTextCtrl_2": 131000000,
+        "wxNotebook_0wxPanel_0wxTextCtrl_3": 91250000,
+        "wxNotebook_0wxPanel_1wxTextCtrl_0": 123000000,
+        "wxNotebook_0wxPanel_1wxTextCtrl_1": 41250000,
+        "wxNotebook_0wxPanel_1wxTextCtrl_2": 8000000,
+        "wxNotebook_0wxPanel_1wxTextCtrl_3": 50000000,
+        "wxNotebook_0wxPanel_2wxTextCtrl_0": 127000000,
+        "wxNotebook_0wxPanel_2wxTextCtrl_1": 66250000,
+        "wxNotebook_0wxPanel_2wxTextCtrl_2": 8000000,
+        "wxNotebook_0wxPanel_2wxTextCtrl_3": 50000000,
         "wxTextCtrl_0": 0,
         "wxTextCtrl_1": 100000,
         "wxTextCtrl_2": 0
@@ -2135,13 +2225,60 @@
           "y": 433
         },
         "wxStaticBox_0wxGrid_0": "0 1 2 3 4 5 6 7",
-        "wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "PAM",
+        "wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "SimpleRobot_AHT20_BMP280",
         "wxStaticBox_1wxCheckBox_0": false,
-        "wxStaticBox_1wxCheckBox_1": false,
-        "wxStaticBox_1wxCheckBox_2": false,
+        "wxStaticBox_1wxCheckBox_1": true,
+        "wxStaticBox_1wxCheckBox_2": true,
         "wxStaticBox_1wxCheckBox_3": false,
-        "wxStaticBox_1wxTextCtrl_0": "3",
+        "wxStaticBox_1wxTextCtrl_0": "2",
         "wxStaticBox_2wxTextCtrl_0": 1524
+      },
+      "Simulation Model Editor": {
+        "__geometry": {
+          "h": 660,
+          "w": 552,
+          "x": 909,
+          "y": 414
+        },
+        "wxNotebook_0": "Model",
+        "wxNotebook_0wxPanel_0wxCheckBox_0": false,
+        "wxNotebook_0wxPanel_0wxCheckBox_1": true,
+        "wxNotebook_0wxPanel_0wxChoice_0": -1,
+        "wxNotebook_0wxPanel_0wxChoice_1": 1,
+        "wxNotebook_0wxPanel_0wxChoice_2": 0,
+        "wxNotebook_0wxPanel_0wxComboBox_0": "",
+        "wxNotebook_0wxPanel_0wxComboBox_1": "",
+        "wxNotebook_0wxPanel_0wxNotebook_0": "Parameters",
+        "wxNotebook_0wxPanel_0wxRadioButton_0": false,
+        "wxNotebook_0wxPanel_0wxRadioButton_1": true,
+        "wxNotebook_0wxPanel_0wxSearchCtrl_0": "",
+        "wxNotebook_0wxPanel_0wxTextCtrl_0": "",
+        "wxNotebook_0wxPanel_1wxGrid_0": "0 1"
+      },
+      "Symbol Fields Table": {
+        "__geometry": {
+          "h": 600,
+          "w": 1200,
+          "x": 360,
+          "y": 240
+        },
+        "wxSplitterWindow_0": 400,
+        "wxSplitterWindow_0wxPanel_0wxSplitterWindow_0": 483,
+        "wxSplitterWindow_0wxPanel_0wxSplitterWindow_0wxPanel_0wxChoice_0": 4,
+        "wxSplitterWindow_0wxPanel_0wxSplitterWindow_0wxPanel_0wxGrid_0": "0 1 2 3",
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0": "Export",
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_0wxCheckBox_0": true,
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_0wxChoice_0": 0,
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_0wxGrid_0": "0 1 2 3 4 5 6 7",
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_0wxSearchCtrl_0": "",
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_1wxCheckBox_0": false,
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_1wxCheckBox_1": false,
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_1wxChoice_0": 0,
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_1wxTextCtrl_0": ",",
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_1wxTextCtrl_1": "\"",
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_1wxTextCtrl_2": ",",
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_1wxTextCtrl_3": "",
+        "wxSplitterWindow_0wxPanel_1wxNotebook_0wxPanel_1wxTextCtrl_5": "\"Reference\",\"Qty\",\"Value\",\"DNP\",\"Exclude from BOM\",\"Exclude from Board\",\"Footprint\",\"Datasheet\"\n\"C1\",\"1\",\"100uF\",\"\",\"\",\"\",\"Capacitor_SMD:C_0805_2012Metric\",\"\"\n\"C2\",\"1\",\"22uF\",\"\",\"\",\"\",\"Capacitor_SMD:C_0805_2012Metric\",\"\"\n\"C3\",\"1\",\"100nF\",\"\",\"\",\"\",\"Capacitor_SMD:C_0805_2012Metric\",\"\"\n\"C4\",\"1\",\"1uF\",\"\",\"\",\"\",\"Capacitor_SMD:C_0805_2012Metric\",\"\"\n\"D1,D4\",\"2\",\"LED\",\"\",\"\",\"\",\"LED_SMD:LED_0805_2012Metric\",\"\"\n\"D2,D3\",\"2\",\"1N4148\",\"\",\"\",\"\",\"Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal\",\"https://assets.nexperia.com/documents/data-sheet/1N4148_1N4448.pdf\"\n\"J1\",\"1\",\"Conn_01x04_Pin\",\"\",\"\",\"\",\"Connector_PinHeader_2.54mm:PinHeader_1x04_P2.54mm_Vertical\",\"\"\n\"J2\",\"1\",\"Screw_Terminal_01x04\",\"\",\"\",\"\",\"TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-04P_1x04_P5.00mm\",\"\"\n\"J3\",\"1\",\"Screw_Terminal_01x03\",\"\",\"\",\"\",\"TerminalBlock:TerminalBlock_MaiXu_MX126-5.0-03P_1x03_P5.00mm\",\"\"\n\"K1\",\"1\",\"RAYEX-L90AS\",\"\",\"\",\"\",\"Relay_THT:Relay_SPST_RAYEX-L90AS\",\"https://a3.sofastcdn.com/attachment/7jioKBjnRiiSrjrjknRiwS77gwbf3zmp/L90-SERIES.pdf\"\n\"K2\",\"1\",\"PR13-5V-450-1C\",\"\",\"\",\"\",\"PR13-5V-450-1C:RELAY_PR13-5V-450-1C\",\"\"\n\"PS1\",\"1\",\"HLK-PM01\",\"\",\"\",\"\",\"Converter_ACDC:Converter_ACDC_Hi-Link_HLK-PMxx\",\"https://h.hlktech.com/download/ACDC%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%973W%E7%B3%BB%E5%88%97/1/%E6%B5%B7%E5%87%8C%E7%A7%913W%E7%B3%BB%E5%88%97%E7%94%B5%E6%BA%90%E6%A8%A1%E5%9D%97%E8%A7%84%E6%A0%BC%E4%B9%A6V2.8.pdf\"\n\"Q1,Q2\",\"2\",\"S8050\",\"\",\"\",\"\",\"Package_TO_SOT_THT:TO-92_Inline\",\"http://www.unisonic.com.tw/datasheet/S8050.pdf\"\n\"R1,R2\",\"2\",\"220\",\"\",\"\",\"\",\"Resistor_SMD:R_0805_2012Metric\",\"\"\n\"R3,R4\",\"2\",\"2.2k\",\"\",\"\",\"\",\"Resistor_SMD:R_0805_2012Metric\",\"\"\n\"R5,R6\",\"2\",\"330\",\"\",\"\",\"\",\"Resistor_SMD:R_0805_2012Metric\",\"\"\n\"R7,R8\",\"2\",\"10k\",\"\",\"\",\"\",\"Resistor_SMD:R_0805_2012Metric\",\"\"\n\"SW1,SW2\",\"2\",\"SW_Push\",\"\",\"\",\"\",\"Button_Switch_THT:SW_PUSH_6mm\",\"\"\n\"U1\",\"1\",\"ESP32-WROOM-32\",\"\",\"\",\"\",\"RF_Module:ESP32-WROOM-32\",\"https://www.espressif.com/sites/default/files/documentation/esp32-wroom-32_datasheet_en.pdf\"\n\"U2,U3\",\"2\",\"PC817\",\"\",\"\",\"\",\"Package_DIP:DIP-4_W7.62mm\",\"http://www.soselectronic.cz/a_info/resource/d/pc817.pdf\"\n\"U4\",\"1\",\"AMS1117-3.3\",\"\",\"\",\"\",\"Package_TO_SOT_SMD:SOT-223-3_TabPin2\",\"http://www.advanced-monolithic.com/pdf/ds1117.pdf\"\n"
       },
       "Symbol Libraries": {
         "__geometry": {
@@ -2153,28 +2290,28 @@
         "wxPanel_0wxAuiNotebook_0": "Project Specific Libraries *",
         "wxPanel_0wxAuiNotebook_0wxPanel_0wxGrid_0": "0 1 2 3 4 5 6 7",
         "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0": "0 1 2 3 4 5 6 7",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0": "${KIPRJMOD}/3rd_party/ESDA25P35-1U1M/ESDA25P35-1U1M.kicad_sym",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "${KIPRJMOD}/3rd_party/ESDA25P35-1U1M/ESDA25P35-1U1M.kicad_sym",
-        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxTextCtrl_0": "TS-1088-AR02016",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0": "${KIPRJMOD}/third_party/TSAL6200/TSAL6200.kicad_sym",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "${KIPRJMOD}/third_party/TSAL6200/TSAL6200.kicad_sym",
+        "wxPanel_0wxAuiNotebook_0wxPanel_1wxGrid_0wxWindow_3wxTextCtrl_0": "",
         "wxPanel_0wxGrid_0": "0 1"
       },
       "Symbol Properties": {
         "__geometry": {
-          "h": 564,
+          "h": 833,
           "w": 1014,
-          "x": 2693,
-          "y": 438
+          "x": 766,
+          "y": 247
         },
-        "wxNotebook_0": "Pin Functions",
+        "wxNotebook_0": "General",
         "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0": "0 1 2 3 4 5 6 7",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0": "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "Connector_PinSocket_2.54mm:PinSocket_1x08_P2.54mm_Vertical",
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0": "PCM_SL_Devices:Glass_Fuse_Socket",
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_0wxTextCtrl_0": "PCM_SL_Devices:Glass_Fuse_Socket",
         "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_1": "TS-1088-AR02016:SW_TS-1088-AR02016",
         "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxComboCtrl_1wxTextCtrl_0": "TS-1088-AR02016:SW_TS-1088-AR02016",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "D7",
-        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_1": "C2290",
-        "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_0": false,
-        "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_1": true,
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_0": "FL1",
+        "wxNotebook_0wxPanel_0wxStaticBox_0wxGrid_0wxWindow_3wxTextCtrl_1": "C105759",
+        "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_0": true,
+        "wxNotebook_0wxPanel_0wxStaticBox_1wxCheckBox_1": false,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_0": -1,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_1": -1,
         "wxNotebook_0wxPanel_0wxStaticBox_1wxChoice_2": 0,
@@ -2187,7 +2324,7 @@
         "wxNotebook_0wxPanel_1wxGrid_0": "0 1 2 3 4",
         "wxNotebook_0wxPanel_2wxCheckBox_0": false,
         "wxNotebook_0wxPanel_2wxGrid_0": "0 1",
-        "wxTextCtrl_0": "PCM_JLCPCB-Diodes:LED,0805,White"
+        "wxTextCtrl_0": "Device:Filter_EMI_LL"
       },
       "Synchronize sheet pins and hierarchical labels": {
         "__geometry": {
@@ -2196,7 +2333,7 @@
           "x": 623,
           "y": 490
         },
-        "wxNotebook_0": "PAM8407"
+        "wxNotebook_0": "SimpleRobot_AHT20_BMP280"
       },
       "Syntax Help": {
         "__geometry": {
@@ -2234,7 +2371,7 @@
         "__geometry": {
           "h": 1080,
           "w": 1888,
-          "x": 32,
+          "x": 3,
           "y": 0
         },
         "wxBitmapComboBox_0": -1,
@@ -2249,7 +2386,7 @@
         "wxOwnerDrawnComboBox_0wxTextCtrl_0": "Default Font",
         "wxOwnerDrawnComboBox_1": -1,
         "wxOwnerDrawnComboBox_1wxTextCtrl_0": "",
-        "wxTextCtrl_0": 6350,
+        "wxTextCtrl_0": 12700,
         "wxTextCtrl_1": 0
       },
       "Track & Via Properties": {
@@ -2337,7 +2474,7 @@
       },
       "Update PCB from Schematic": {
         "__geometry": {
-          "h": 671,
+          "h": 692,
           "w": 713,
           "x": 619,
           "y": 204
@@ -2347,9 +2484,10 @@
         "wxPanel_0wxStaticBox_0wxCheckBox_2": true,
         "wxPanel_0wxStaticBox_0wxCheckBox_3": true,
         "wxPanel_0wxStaticBox_0wxCheckBox_4": true,
-        "wxPanel_0wxStaticBox_0wxHtmlWindow_0": 32,
+        "wxPanel_0wxStaticBox_0wxHtmlWindow_0": 21,
         "wxStaticBox_0wxCheckBox_0": false,
         "wxStaticBox_0wxCheckBox_1": false,
+        "wxStaticBox_0wxCheckBox_2": false,
         "wxStaticBox_1wxCheckBox_0": true,
         "wxStaticBox_1wxCheckBox_1": true,
         "wxStaticBox_1wxCheckBox_2": false,
@@ -2368,9 +2506,9 @@
         "wxPanel_2wxStaticBox_0wxCheckBox_2": true,
         "wxPanel_2wxStaticBox_0wxCheckBox_3": true,
         "wxPanel_2wxStaticBox_0wxCheckBox_4": true,
-        "wxPanel_2wxStaticBox_0wxHtmlWindow_0": 38,
-        "wxRadioButton_0": true,
-        "wxRadioButton_1": false,
+        "wxPanel_2wxStaticBox_0wxHtmlWindow_0": 0,
+        "wxRadioButton_0": false,
+        "wxRadioButton_1": true,
         "wxRadioButton_2": false,
         "wxRadioButton_3": false,
         "wxRadioButton_4": false,
@@ -2386,9 +2524,9 @@
         "wxStaticBox_1wxCheckBox_7": true,
         "wxStaticBox_1wxCheckBox_8": false,
         "wxStaticBox_1wxCheckBox_9": false,
-        "wxTextCtrl_0": "D3",
-        "wxTextCtrl_1": "ESDA25P35-1U1M",
-        "wxTextCtrl_2": "ESDA25P35-1U1M:ESDA25P35-1U1M",
+        "wxTextCtrl_0": "A1",
+        "wxTextCtrl_1": "TSOP38238",
+        "wxTextCtrl_2": "TSOP38238:TSOP38238",
         "wxTextCtrl_3": ""
       },
       "View Preset Switcher": {
@@ -2403,8 +2541,8 @@
         "__geometry": {
           "h": 222,
           "w": 416,
-          "x": 2992,
-          "y": 609
+          "x": 752,
+          "y": 429
         },
         "wxBitmapComboBox_0": 5,
         "wxTextCtrl_0": 0,
@@ -2459,14 +2597,20 @@
     "update_check_prompt": true,
     "zone_fill_warning": false
   },
+  "embed_file_defaults": {
+    "datasheet": true,
+    "drawing_sheet": true,
+    "model_3d": false,
+    "sim_model": false
+  },
   "environment": {
-    "vars": null
+    "vars": {}
   },
   "git": {
     "authorEmail": "",
     "authorName": "",
     "enableGit": true,
-    "repositories": null,
+    "repositories": [],
     "updatInterval": 5,
     "useDefaultAuthor": true
   },
@@ -2510,6 +2654,9 @@
   "package_manager": {
     "sash_pos": 446
   },
+  "relative_path_defaults": {
+    "jobset_destination": false
+  },
   "session": {
     "pinned_design_block_libs": [],
     "pinned_fp_libs": [],
@@ -2538,6 +2685,6 @@
     "pdf_viewer_name": "",
     "text_editor": "/usr/bin/open -e",
     "use_system_pdf_viewer": true,
-    "working_dir": "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/annea-audiospeaker-hw0/electronics/power_hub_usbc_dfp_5v"
+    "working_dir": "/Users/davidandreoletti/Documents/Developments/APPLIANCE_WORKSPACE/appliances.git/design/lingh-hitachi-aircon-hw0/electronics/hitachi_aircon_ir_transreceiver"
   }
 }

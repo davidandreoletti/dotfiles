@@ -28,6 +28,34 @@
                 "type": "plugin",
                 "versions": [
                     {
+                        "download_sha256": "00c3949e960bb49e39787e9d23f48715422639b75580a6f032ed557f7bf66a8e",
+                        "download_size": 59781209,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.5.0.zip",
+                        "install_size": 64897466,
+                        "kicad_version": "6.0",
+                        "runtime": "ipc",
+                        "status": "stable",
+                        "version": "2.5.0"
+                    },
+                    {
+                        "download_sha256": "b97d8dde3d034124d34470e4d44853982e980dcbc400eb5a2851631bf0d96841",
+                        "download_size": 59255829,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.4.1.zip",
+                        "install_size": 64222778,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.4.1"
+                    },
+                    {
+                        "download_sha256": "ab3205470ec8c9cee2dfa7018567effe4cf569ad62af5e8dd99d5fd23ec8819e",
+                        "download_size": 58426168,
+                        "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.3.0.zip",
+                        "install_size": 63247288,
+                        "kicad_version": "6.0",
+                        "status": "stable",
+                        "version": "2.3.0"
+                    },
+                    {
                         "download_sha256": "7478de46722ddc8b9b324ea41b4bb9e9bf4083deb33baa54fa62ae8bd35375ef",
                         "download_size": 53422860,
                         "download_url": "https://github.com/freerouting/freerouting/raw/master/integrations/KiCad/kicad-freerouting-2.2.4.zip",
@@ -169,10 +197,20 @@
                 },
                 "tags": [
                     "footprints",
-                    "symbols"
+                    "symbols",
+                    "models"
                 ],
                 "type": "library",
                 "versions": [
+                    {
+                        "download_sha256": "7bb4fdc35d4622ec089261e248d3a1d943239dfc9a6d9fda3bd1e351763ec036",
+                        "download_size": 41419441,
+                        "download_url": "https://github.com/4ms/4ms-kicad-lib/releases/download/1.1.0/4ms-kicad-lib-PCM-1.1.0.zip",
+                        "install_size": 221360447,
+                        "kicad_version": "10.0",
+                        "status": "stable",
+                        "version": "1.1.0"
+                    },
                     {
                         "download_sha256": "09da3a06b3912daadc0530abc5722a9660b547ef24db3a802ddc2e262e4c2ef3",
                         "download_size": 356300,
@@ -1989,6 +2027,7 @@
                 "license": "MIT",
                 "name": "KiCad Routing Tools",
                 "resources": {
+                    "Donate": "https://ko-fi.com/drandyhaas",
                     "bugtracker": "https://github.com/drandyhaas/KiCadRoutingTools/issues",
                     "homepage": "https://github.com/drandyhaas/KiCadRoutingTools",
                     "repository": "https://github.com/drandyhaas/KiCadRoutingTools"
@@ -2001,6 +2040,96 @@
                 ],
                 "type": "plugin",
                 "versions": [
+                    {
+                        "download_sha256": "0a1bc62d0650deca9ab27d5fd04dfc0ac78931cce07976da7027db0c777d8eed",
+                        "download_size": 15620390,
+                        "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.23.7/KiCadRoutingTools-0.23.7.zip",
+                        "install_size": 33384061,
+                        "kicad_version": "9.0",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "runtime": "swig",
+                        "status": "testing",
+                        "version": "0.23.7"
+                    },
+                    {
+                        "download_sha256": "69f8c442fbe06468231d495a3f9db84d10123a7d6748e57919aa87d0811bfb81",
+                        "download_size": 7980582,
+                        "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.22.1/KiCadRoutingTools-0.22.1.zip",
+                        "install_size": 19814862,
+                        "kicad_version": "9.0",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "runtime": "swig",
+                        "status": "testing",
+                        "version": "0.22.1"
+                    },
+                    {
+                        "download_sha256": "a989af2fa719c3b8d0763cae73dc0be5738a4c3e73c64741a7baaf0c4730c60c",
+                        "download_size": 5924458,
+                        "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.20.4/KiCadRoutingTools-0.20.4.zip",
+                        "install_size": 13718500,
+                        "kicad_version": "9.0",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "runtime": "swig",
+                        "status": "testing",
+                        "version": "0.20.4"
+                    },
+                    {
+                        "download_sha256": "34733d55cf4728244b0aee47a5e6a92d7d9f1a114b9e835f248ca8b219e99570",
+                        "download_size": 5609760,
+                        "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.19.1/KiCadRoutingTools-0.19.1.zip",
+                        "install_size": 12788772,
+                        "kicad_version": "9.0",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "runtime": "swig",
+                        "status": "testing",
+                        "version": "0.19.1"
+                    },
+                    {
+                        "download_sha256": "2fd1be90b08084ff97bf1f700a229feb448ada27ddf6214882bf6bf78797d5bf",
+                        "download_size": 5000340,
+                        "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.17.6/KiCadRoutingTools-0.17.6.zip",
+                        "install_size": 10986255,
+                        "kicad_version": "9.0",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "runtime": "swig",
+                        "status": "testing",
+                        "version": "0.17.6"
+                    },
+                    {
+                        "download_sha256": "8dd2fbaf57c6475b02ed0f5f573e13b57b0c5d9732f5b86c2410c41b07de8f1f",
+                        "download_size": 4586367,
+                        "download_url": "https://github.com/drandyhaas/KiCadRoutingTools/releases/download/v0.17.3/KiCadRoutingTools-0.17.3.zip",
+                        "install_size": 9711752,
+                        "kicad_version": "9.0",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "runtime": "swig",
+                        "status": "testing",
+                        "version": "0.17.3"
+                    },
                     {
                         "download_sha256": "f38dbcf13e7483091e649a992c030eacfec32a110f3244dc3f24da6f2ad84de7",
                         "download_size": 4346788,
@@ -2155,6 +2284,21 @@
                 ],
                 "type": "plugin",
                 "versions": [
+                    {
+                        "download_sha256": "de64f5f78dcdb9ffe744599e310c79330d2d9dba8b74ccb968f9169790689cb5",
+                        "download_size": 150771,
+                        "download_url": "https://github.com/openscopeproject/InteractiveHtmlBom/releases/download/v2.12.0/InteractiveHtmlBom_v2.12.0_pcm.zip",
+                        "install_size": 734659,
+                        "kicad_version": "6.0",
+                        "kicad_version_max": "10",
+                        "platforms": [
+                            "linux",
+                            "macos",
+                            "windows"
+                        ],
+                        "status": "stable",
+                        "version": "2.12.0"
+                    },
                     {
                         "download_sha256": "bc82207b0753258da4779c4d650ca715a444d0d8d45a3a5d8d02b11c86295a7f",
                         "download_size": 148871,
