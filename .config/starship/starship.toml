@@ -6,12 +6,17 @@ add_newline = false
 # Follows symlinks to check if they're directories; used in modules such as git.
 # - If you have symlinks to networked filesystems, consider setting follow_symlinks to false.
 follow_symlinks = false
+# Upper bound (ms) for every external command run by a custom module.
+# Default is 500. This caps the damage when a command hangs (e.g. ssh-add
+# talking to a dead or forwarded-over-broken-connection SSH agent) instead of
+# letting each prompt stall for seconds.
+command_timeout = 300
 
 format = '''
 ((exit_code:$status)(duration:$cmd_duration))
 ${custom.delimiter}
 \[$username@$hostname\]\[$time\] $fill ($git_branch@$git_commit$git_status ${custom.git_message})($hg_branch)($fossil_branch)
-\[$directory\](k8s:$kubernetes ${custom.k8s_prod_warning})(docker:$docker_context)(container:$container)(azure:$azure)(aws:$aws) $fill (ssh_keys:${custom.ssh_no_keys}${custom.ssh_keys}(rust:$rust)(python:$python)(conda:$conda))
+\[$directory\](k8s:$kubernetes ${custom.k8s_prod_warning})(docker:$docker_context)(container:$container)(azure:$azure)(aws:$aws) $fill (ssh_keys:${custom.ssh_keys}(rust:$rust)(python:$python)(conda:$conda))
 $character
 '''
 
@@ -201,22 +206,15 @@ symbol='⚠️ '
 style='bold red'
 format='[$symbol($output)]($style)'
 
-[custom.ssh_no_keys]
-disabled = false
-description = "SSH missing keys"
-when = ". ~/.ssh/agent/env/default; ssh-add -l | grep -q 'no identities'"
-command = "echo 0"
-format = "$symbol[$output]($style) "
-shell = ["bash", "--noprofile", "--norc"]
-symbol = ""
-style = "bold fg:red"
-
 [custom.ssh_keys]
 disabled = false
-description = "SSH key count"
-when = ". ~/.ssh/agent/env/default; ssh-add -l | grep -v -q 'no identities'"
-command = ". ~/.ssh/agent/env/default; ssh-add -l | grep -v 'no identities' | wc -l"
-format = "$symbol[$output]($style) "
+description = "SSH agent key count (red 0 when the agent has no identities)"
+# Single ssh-add invocation per prompt.
+# Previously two modules ran ssh-add up to three times per prompt (each module's
+# `when` plus ssh_keys' `command`), and every call blocks until command_timeout
+# when the agent socket is dead or forwarded over a broken connection.
+when = true
+command = '''n=$(. ~/.ssh/agent/env/default 2>/dev/null; ssh-add -l 2>/dev/null | grep -vc "no identities"); if [ "$n" -eq 0 ]; then printf '\033[1;31m0 \033[0m'; else printf '\033[1;32m%s \033[0m' "$n"; fi'''
+format = "$output"
 shell = ["bash", "--noprofile", "--norc"]
-symbol = ""
-style = "bold fg:green"
+style = "none"
