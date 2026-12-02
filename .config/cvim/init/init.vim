@@ -450,7 +450,7 @@ elseif g:vimDistribution ==# g:VIM_FLAVOR_NEOVIM
         \ 'name': 'ibhagwan/fzf-lua',
         \ 'lazy': 1,
         \ 'cmd': ['Files', 'GFiles', 'Buffers', 'Colors', 'Ag', 'Rg', 'RG', 'Lines', 'Blines', 'Tags', 'BTags', 'Changes', 'Marks', 'Jumps', 'Windows', 'Locate', 'History', 'Snippets', 'Commits', 'BCommits', 'Commands', 'Maps', 'Helptags', 'Filetypes' ],
-        \ 'setting': "$HOME/.config/cvim/settings/nvim_fzf_lua.lua"
+        \ 'setting': "$HOME/.config/cvim/settings/nvim_fzf.lua"
         \ }
 endif
 " Show a VCS diff using Vim's sign column.
