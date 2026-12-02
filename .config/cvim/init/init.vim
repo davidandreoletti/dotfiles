@@ -449,7 +449,7 @@ elseif g:vimDistribution ==# g:VIM_FLAVOR_NEOVIM
     let cvim_plugins.nvim_fzf_lua = {
         \ 'name': 'ibhagwan/fzf-lua',
         \ 'lazy': 1,
-        \ 'cmd': ['Files', 'GFiles', 'Buffers', 'Colors', 'Ag', 'Rg', 'RG', 'Lines', 'Blines', 'Tags', 'BTags', 'Changes', 'Marks', 'Jumps', 'Windows', 'Locate', 'History', 'Snippets', 'Commits', 'BCommits', 'Commands', 'Maps', 'Helptags', 'Filetypes' ],
+        \ 'cmd': ['Files', 'GFiles', 'Buffers', 'Colors', 'Rg', 'RG', 'Lines', 'BLines', 'Tags', 'BTags', 'Changes', 'Marks', 'Jumps', 'History', 'Commits', 'BCommits', 'Commands', 'Maps', 'Helptags', 'Filetypes' ],
         \ 'setting': "$HOME/.config/cvim/settings/nvim_fzf.lua"
         \ }
 endif
