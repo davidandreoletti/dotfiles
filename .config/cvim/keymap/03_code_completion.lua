@@ -77,15 +77,9 @@ if vim.fn.has('nvim') == 1 then
             end
             -- Enable code lens support
             if client:supports_method(vim.lsp.protocol.Methods.textDocument_codeLens) then
-                local gid = vim.api.nvim_create_augroup("UserLSPDocumentCodeLens", { clear = true })
-                vim.api.nvim_create_autocmd({"CursorHold","InsertLeave"}, {
-                    group = gid,
-                    buffer = buffer,
-                    callback = function()
-                        vim.lsp.codelens.refresh({ bufnr = buffer })
-                    end,
-                    desc = "Display code lens"
-                })
+                -- Codelens are refreshed automatically on buffer changes (see
+                -- :help vim.lsp.codelens), so enabling once per buffer is enough.
+                vim.lsp.codelens.enable(true, { bufnr = buffer })
             end
             -- Enable diagonstic support
             if client:supports_method(vim.lsp.protocol.Methods.textDocument_diagnostic) then
