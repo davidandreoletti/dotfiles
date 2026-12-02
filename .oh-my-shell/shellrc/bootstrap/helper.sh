@@ -98,26 +98,35 @@ function dot_delayed_plugins_step_if_exists() {
         (
             {
                 local stepLockFile="/tmp/$USER.oh_my_shellrc.$stepName.lock"
-                exec {lock_fd}>"$stepLockFile" || exit 1
-                flock -n "$lock_fd" || {
+                # Use a fixed fd so it can be closed around the child processes below.
+                # Otherwise daemons started by a post step (mpd, libvirt, ...) inherit
+                # the lock fd and keep holding it for as long as they run, which
+                # silently disables every later post step and leaks the step files.
+                exec 9>"$stepLockFile" || exit 1
+                flock -n 9 || {
                     echo "$stepName post.sh lock failed: $stepLockFile" >&2
+                    command rm -f "$stepFile"
                     exit 1
                 }
 
                 while IFS= read -r pluginName; do
                     export SHELLRC_CURRENT_PLUGIN_DIR="${SHELLRC_PLUGINS_DIR}/${pluginName}"
-                    local startTime=$(_timeNow)
+                    if [[ -n "$SHELLRC_PROFILE_SPEED" ]]; then
+                        local startTime=$(_timeNow)
+                    fi
 
-                    dot_if_exists "${SHELLRC_CURRENT_PLUGIN_DIR}/${stepName}.sh"
+                    dot_if_exists "${SHELLRC_CURRENT_PLUGIN_DIR}/${stepName}.sh" 9>&-
 
-                    local endTime=$(_timeNow)
-                    local runtime=$(_timeInterval $startTime $endTime)
-                    _reportIfSlowerThan "plugin" "$pluginName" "$stepName" $runtime $reportSpeedOverDurationMs
+                    if [[ -n "$SHELLRC_PROFILE_SPEED" ]]; then
+                        local endTime=$(_timeNow)
+                        local runtime=$(_timeInterval $startTime $endTime)
+                        _reportIfSlowerThan "plugin" "$pluginName" "$stepName" $runtime $reportSpeedOverDurationMs
+                    fi
                     unset SHELLRC_CURRENT_PLUGIN_DIR
                 done <"$stepFile"
                 command rm -f "$stepFile"
 
-                flock -u "$lock_fd"
+                flock -u 9
             } &
 
             pid=$!
@@ -137,53 +146,73 @@ function dot_plugin_if_exists() {
     local reportSpeedOverDurationMs="${2:-50}"
     local reportStepSpeedOverDurationMs="${2:-5}"
 
-    local startTime=$(_timeNow)
+    # Speed profiling is opt-in. Forks are expensive, so only pay for timing
+    # (and the command substitutions it requires) when it is enabled.
+    local profiling=""
+    [[ -n "$SHELLRC_PROFILE_SPEED" ]] && profiling=1
+
+    local startTime=""
+    [[ -n "$profiling" ]] && startTime=$(_timeNow)
 
     # plugin's bin dir
-    local binStepStartTime=$(_timeNow)
+    local binStepStartTime=""
+    [[ -n "$profiling" ]] && binStepStartTime=$(_timeNow)
     export SHELLRC_CURRENT_PLUGIN_DIR="${SHELLRC_PLUGINS_DIR}/${pluginName}"
     if_dir_exists "${SHELLRC_CURRENT_PLUGIN_DIR}/bin" && path_prepend "${SHELLRC_CURRENT_PLUGIN_DIR}/bin"
-    local binStepEndTime=$(_timeNow)
-    local binStepRuntime=$(_timeInterval $binStepStartTime $binStepEndTime)
-    _reportIfSlowerThan "plugin" "$pluginName" "bin" $binStepRuntime $reportStepSpeedOverDurationMs
+    if [[ -n "$profiling" ]]; then
+        local binStepEndTime=$(_timeNow)
+        local binStepRuntime=$(_timeInterval $binStepStartTime $binStepEndTime)
+        _reportIfSlowerThan "plugin" "$pluginName" "bin" $binStepRuntime $reportStepSpeedOverDurationMs
+    fi
 
     # plugin's *.sh files
     for step in "environment.sh" "functions.sh" "aliases.sh" "private/environment.sh" "private/functions.sh" "private/aliases.sh"; do
         local fileStep="${SHELLRC_CURRENT_PLUGIN_DIR}/$step"
         if test -f "$fileStep"; then
-            local stepStartTime=$(_timeNow)
+            local stepStartTime=""
+            [[ -n "$profiling" ]] && stepStartTime=$(_timeNow)
             dot_if_exists "$fileStep"
-            local stepEndTime=$(_timeNow)
-            local stepRuntime=$(_timeInterval $stepStartTime $stepEndTime)
-            _reportIfSlowerThan "plugin" "$pluginName" "$step" $stepRuntime $reportStepSpeedOverDurationMs
+            if [[ -n "$profiling" ]]; then
+                local stepEndTime=$(_timeNow)
+                local stepRuntime=$(_timeInterval $stepStartTime $stepEndTime)
+                _reportIfSlowerThan "plugin" "$pluginName" "$step" $stepRuntime $reportStepSpeedOverDurationMs
+            fi
         fi
     done
 
     # plugin's completion.sh file
     if test -f "${SHELLRC_CURRENT_PLUGIN_DIR}/completions.sh"; then
-        local completionStepStartTime=$(_timeNow)
+        local completionStepStartTime=""
+        [[ -n "$profiling" ]] && completionStepStartTime=$(_timeNow)
         local stepCompletionFile=$(shell_session_step_file "completions")
         echo "$pluginName" >>"$stepCompletionFile"
-        local completionStepEndTime=$(_timeNow)
-        local completionStepRuntime=$(_timeInterval $completionStepStartTime $completionStepEndTime)
-        _reportIfSlowerThan "plugin" "$pluginName" "completion" $completionStepRuntime $reportStepSpeedOverDurationMs
+        if [[ -n "$profiling" ]]; then
+            local completionStepEndTime=$(_timeNow)
+            local completionStepRuntime=$(_timeInterval $completionStepStartTime $completionStepEndTime)
+            _reportIfSlowerThan "plugin" "$pluginName" "completion" $completionStepRuntime $reportStepSpeedOverDurationMs
+        fi
     fi
 
     # plugin's post.sh file
     if test -f "${SHELLRC_CURRENT_PLUGIN_DIR}/post.sh"; then
-        local postStepStartTime=$(_timeNow)
+        local postStepStartTime=""
+        [[ -n "$profiling" ]] && postStepStartTime=$(_timeNow)
         local stepPostFile=$(shell_session_step_file "post")
         echo "$pluginName" >>"$stepPostFile"
-        local postStepEndTime=$(_timeNow)
-        local postStepRuntime=$(_timeInterval $postStepStartTime $postStepEndTime)
-        _reportIfSlowerThan "plugin" "$pluginName" "post" $postStepRuntime $reportStepSpeedOverDurationMs
+        if [[ -n "$profiling" ]]; then
+            local postStepEndTime=$(_timeNow)
+            local postStepRuntime=$(_timeInterval $postStepStartTime $postStepEndTime)
+            _reportIfSlowerThan "plugin" "$pluginName" "post" $postStepRuntime $reportStepSpeedOverDurationMs
+        fi
     fi
 
     unset SHELLRC_CURRENT_PLUGIN_DIR
 
-    local endTime=$(_timeNow)
-    local runtime=$(_timeInterval $startTime $endTime)
-    _reportIfSlowerThan "plugin" "$pluginName" "total" $runtime $reportSpeedOverDurationMs
+    if [[ -n "$profiling" ]]; then
+        local endTime=$(_timeNow)
+        local runtime=$(_timeInterval $startTime $endTime)
+        _reportIfSlowerThan "plugin" "$pluginName" "total" $runtime $reportSpeedOverDurationMs
+    fi
     unset SHELLRC_CURRENT_PLUGIN_DIR
 }
 
