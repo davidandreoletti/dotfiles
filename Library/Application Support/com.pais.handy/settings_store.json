@@ -1,6 +1,6 @@
 {
   "settings": {
-    "airpods_mode": false,
+    "airpods_mode": true,
     "always_on_microphone": false,
     "app_language": "en",
     "append_trailing_space": false,
@@ -32,7 +32,7 @@
         "name": "Transcribe with Post-Processing"
       }
     },
-    "chinese_script": "as_transcribed",
+    "chinese_script": "traditional_tw",
     "clamshell_microphone": null,
     "clipboard_handling": "dont_modify",
     "custom_filler_words": null,
@@ -173,7 +173,7 @@
       }
     ],
     "post_process_selected_prompt_id": "default_improve_transcriptions",
-    "recording_retention_period": "preserve_limit",
+    "recording_retention_period": "never",
     "reliable_paste": false,
     "selected_channel": null,
     "selected_language": "auto",
