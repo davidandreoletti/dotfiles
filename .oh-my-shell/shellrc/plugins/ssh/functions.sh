@@ -15,3 +15,11 @@ f_ssh_home_fix_files_and_folders_permissions() {
     find -L "$sshDir" -type f -exec chmod -v 600 {} \;
     find -L "$sshDir" -type d -exec chmod -v 700 {} \;
 }
+
+f_ssh_generate_keypair() {
+    local keytype="$1"
+    local comment="$2"
+    local filepath="$3"
+
+    ssh-keygen -t "$keytype" -C "$comment" -f "$filepath"
+}

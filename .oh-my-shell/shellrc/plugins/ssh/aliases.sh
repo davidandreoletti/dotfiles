@@ -1,7 +1,7 @@
 # Generate PQC capacable Ed25519 (or non PQC capable ED25519) key pair
 # Usage: ssh_key_generate_rsa_4096 "email@me.com"
-alias ssh_key_generate_ed25519='ssh-keygen -t ed25519 -C '
-alias ssh_key_generate_mldsa44_ed25519='ssh-keygen -t mldsa44-ed25519 -C '
+alias ssh_key_generate_ed25519='f_ssh_generate_keypair "ed25519" '
+alias ssh_key_generate_mldsa44_ed25519='f_ssh_generate_keypair "mldsa44-ed25519" '
 
 # Fix SSH key pair. Typically you want:
 # - .ssh directory permissions to be 700 (drwx------)
