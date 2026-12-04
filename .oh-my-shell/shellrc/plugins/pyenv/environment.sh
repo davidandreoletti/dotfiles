@@ -1,26 +1,24 @@
 # Python version manager on macOS
 # - https://opensource.com/article/19/5/python-3-default-mac
 export PYENV_ROOT="$HOME/.pyenv"
+export PYENV_SHELL="$SHELL_NAME"
 
-# src: https://github.com/pyenv/pyenv-virtualenv/issues/135
-# Not sure I want this yet
-#export PYENV_VIRTUALENV_DISABLE_PROMPT=1
+# `pyenv init --path` only ensures the shims directory is first in PATH, but
+# does so by spawning bash and walking PATH on every shell. Do it directly;
+# path_prepend also keeps the entry deduplicated.
+path_prepend "${PYENV_ROOT}/shims"
 
-# Init pyenv:
-# - Define where pyenv repo is cloned
-# - Path to pyenv binary
-# - Enable pyenv shim
-# - Install the sh dispatch
-# src: https://github.com/ohmyzsh/ohmyzsh/blob/c0074974313215360a9529e01204792cdf6ca473/plugins/pyenv/pyenv.plugin.zsh#L78
-eval "$(pyenv init --path --no-rehash $SHELL_NAME)"
-
-# Init pyenv plugins
-if command_exists pyenv-virtualenv-init ;
-then
-    # official setup
-    #eval "$(pyenv virtualenv-init -)";
-    # unofficial setup yet shell response is much faster
-    # src: https://github.com/pyenv/pyenv-virtualenv/issues/259#issuecomment-1731123922
-    # src: https://github.com/ohmyzsh/ohmyzsh/blob/c0074974313215360a9529e01204792cdf6ca473/plugins/pyenv/pyenv.plugin.zsh#L82
-    eval "$(pyenv virtualenv-init - $SHELL_NAME | sed s/precmd/chpwd/g)";
+# `pyenv virtualenv-init` emits a static chpwd hook. Generating it spawns
+# pyenv/python (~80 ms per shell), so cache the generated hook and only
+# regenerate it when one of the pyenv binaries changes.
+if command_exists pyenv-virtualenv-init; then
+    _pyenv_virtualenv_init_cache="${XDG_CACHE_HOME:-$HOME/.cache}/oh-my-shell/pyenv-virtualenv-init.zsh"
+    if [[ ! -s "$_pyenv_virtualenv_init_cache" \
+        || "$(command -v pyenv)" -nt "$_pyenv_virtualenv_init_cache" \
+        || "$(command -v pyenv-virtualenv-init)" -nt "$_pyenv_virtualenv_init_cache" ]]; then
+        mkdir -p "$(dirname "$_pyenv_virtualenv_init_cache")"
+        pyenv virtualenv-init - "$SHELL_NAME" | sed 's/precmd/chpwd/g' >"$_pyenv_virtualenv_init_cache"
+    fi
+    source "$_pyenv_virtualenv_init_cache"
+    unset _pyenv_virtualenv_init_cache
 fi

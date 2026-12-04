@@ -5,7 +5,10 @@
 #shellcheck disable=SC2034
 LIBVIRT_POOL_MANUAL_ROOT_DIR="$HOME/Documents/VirtualMachines/libvirt"
 #shellcheck disable=SC1007
-LIBVIRT_THIS_PLUGIN_DIR=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd -P)
+# ${0%/*} resolves the plugin directory from the sourced file path without
+# `cd`, which would run the chpwd hooks (pyenv-virtualenv, recent-dirs, ...) on
+# every shell startup.
+LIBVIRT_THIS_PLUGIN_DIR="${0%/*}"
 export LIBVIRT_DEFAULT_URI="qemu:///session"
 
 function f_libvirt_pool_local_setup {

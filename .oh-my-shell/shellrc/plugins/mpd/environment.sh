@@ -9,5 +9,15 @@ else
 fi
 
 # Export MPD host/port for mpd clients to communicate with: mpc, ncmpc, pms
-export MPD_PORT=$(command cat $MPD_COMMON_CONF_FILE | grep "^port" | cut -d\" -f2)
-export MPD_HOST=$(command cat $MPD_COMMON_CONF_FILE | grep "^bind_to_address" | cut -d\" -f2)
+# Parse both values in a single awk pass instead of spawning cat/grep/cut twice.
+_mpd_conf="$(command awk -F'"' '
+    /^port[[:space:]]/            { port = $2 }
+    /^bind_to_address[[:space:]]/ { host = $2 }
+    END { print port; print host }
+' "$MPD_COMMON_CONF_FILE")"
+{
+    read -r MPD_PORT
+    read -r MPD_HOST
+} <<< "$_mpd_conf"
+export MPD_PORT MPD_HOST
+unset _mpd_conf

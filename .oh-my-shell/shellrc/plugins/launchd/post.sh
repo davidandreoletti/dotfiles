@@ -21,11 +21,26 @@ if is_macos; then
         job_file="$(basename $job)"
 
         # Generate file name for template based jobs
-        job_file2="$(echo "$job_file" | sed "s/__USER__/$USER/g")"
+        job_file2="${job_file//__USER__/$USER}"
 
         # Check if template based job
-        test "$job_file" != "$job_file2"
-        templated=$?
+        if test "$job_file" != "$job_file2"; then
+            templated=0
+            job_file="$job_file2"
+        else
+            templated=1
+        fi
+
+        job_name="${job_file%.plist}"
+        target_job="$target_dir/$job_file"
+
+        # Fast path: the job is installed, up to date and already registered
+        # with launchd. Re-running bootout/bootstrap/start on every shell costs
+        # ~50 ms and is unnecessary when nothing changed.
+        if test -e "$target_job" && ! test "$job" -nt "$target_job" \
+            && launchctl list 2>/dev/null | grep -q "$job_name"; then
+            continue
+        fi
 
         # Fill template
         if test $templated -eq 0; then
@@ -33,11 +48,7 @@ if is_macos; then
             job_new="$launch_dir/$job_file2"
             sed "s/__USER__/$USER/g" "$job" >"$job_new"
             job="$job_new"
-            job_file="$job_file2"
         fi
-
-        job_name="$(echo $job_file | sed -E 's/\.plist//')"
-        target_job="$target_dir/$job_file"
 
         if ! test -d "$target_dir"; then
             # macOS Sonoma brand new install: ~/Library/LaunchAgents does not exist
