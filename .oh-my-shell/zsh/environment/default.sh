@@ -19,8 +19,12 @@ export KEYTIMEOUT=1
 
 # Search history as in Bash with Ctrl-R
 #bindkey '^R' history-incremental-search-backward
+
 # Show history with arrow up key
-bindkey '^[[A' fzf-history-widget
+# Note: History recall (Up arrow) is bound in zsh/custom/default.sh, which loads
+#       after zsh-autocomplete. zsh-autocomplete re-binds the arrow keys when it
+#       loads, so binding them here would be silently overridden.
+#bindkey '^[[A' fzf-history-widget
 
 # cd into string typed on the terminal if said string is a directory
 setopt autocd
