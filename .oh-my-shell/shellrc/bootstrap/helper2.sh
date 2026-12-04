@@ -152,31 +152,40 @@ homebrew_cask_package_path_prefix() {
     echo "$(homebrew_packages_path_prefix)/../Caskroom/$packageNameOrRelativePathName"
 }
 
+# Keep the search paths duplicate-free. Nested shells inherit an already
+# augmented PATH and then prepend/append the same directories again; without
+# this every nesting level made command lookup slower (e.g. `_command_names`
+# scanning the same ~20 directories 3+ times).
+typeset -gU path
+typeset -gU manpath
+typeset -gU fpath
+path=($path)
+manpath=($manpath)
+fpath=($fpath)
+
 path_prepend() {
     local newPath="$1"
-    #echo "PATH: $newPath"
-    PATH="$newPath:$PATH"
+    # Move the entry to the front instead of adding a duplicate.
+    path=("$newPath" ${path:#$newPath})
     export PATH
 }
 
 path_append() {
     local newPath="$1"
-    #echo "PATH: $newPath:"
-    PATH="$PATH:$newPath"
+    # Move the entry to the end instead of adding a duplicate.
+    path=(${path:#$newPath} "$newPath")
     export PATH
 }
 
 manpath_append() {
     local newPath="$1"
-    #echo "MANPATH: $newPath:"
-    MANPATH="$MANPATH:$newPath"
+    manpath=(${manpath:#$newPath} "$newPath")
     export MANPATH
 }
 
 manpath_prepend() {
     local newPath="$1"
-    #echo "MANPATH: $newPath"
-    MANPATH="$newPath:$MANPATH"
+    manpath=("$newPath" ${manpath:#$newPath})
     export MANPATH
 }
 
