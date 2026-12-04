@@ -49,6 +49,12 @@ dot_if_exists "$HOMEBREW_FZF_KEYBINDINGS_DIR"
 # Real time completion
 dot_if_exists "$(homebrew_package_path_prefix "/zsh-autocomplete/share/zsh-autocomplete/zsh-autocomplete.plugin.zsh")"
 
+# Fetch completions only once typing pauses. Without this, zsh-autocomplete
+# starts an async completion (fork + zpty) on every keystroke, which makes long
+# commands feel laggy (~190 ms vs ~40 ms per command) and keeps the completion
+# engine busy when Tab is pressed.
+zstyle ':autocomplete:*' delay 0.15
+
 # First insert the common substring
 # - all Tab widgets
 zstyle ':autocomplete:*complete*:*' insert-unambiguous yes
@@ -56,9 +62,10 @@ zstyle ':autocomplete:*complete*:*' insert-unambiguous yes
 zstyle ':autocomplete:*history*:*' insert-unambiguous yes
 # - ^S
 zstyle ':autocomplete:menu-search:*' insert-unambiguous yes
-# Make Tab and ShiftTab go to the menu
-bindkey '^I' menu-select
-bindkey "$terminfo[kcbt]" menu-select
+# NOTE: Do not rebind Tab/Shift-Tab to `menu-select`. zsh-autocomplete already
+# enters the completion menu from its own Tab widget; overriding it makes every
+# completion re-enter recursively ("completion cannot be used recursively") and
+# floods ~/.local/state/zsh-autocomplete/log.
 
 # Suggestions
 dot_if_exists "$(homebrew_package_path_prefix "/zsh-autosuggestions/share/zsh-autosuggestions/zsh-autosuggestions.zsh")"
