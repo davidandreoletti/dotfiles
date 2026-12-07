@@ -1,23 +1,21 @@
 #!/bin/sh
 
-# This hook is called with the following parameters:
-#
-# $1 -- Name of the remote to which the push is being done
-# $2 -- URL to which the push is being done
-#
-# Information about the commits which are being pushed is supplied as lines to
-# the standard input in the form:
-#
-#   <local ref> <local sha1> <remote ref> <remote sha1>
-#
-
-remote="$1"
-url="$2"
+# This hook is called with 0 parameters nor standard input
 
 IFS=' '
 GIT_DEFAULT_HOOKS_DIR="$HOME/.config/git/hooks"
-while read local_ref local_sha remote_ref remote_sha
-do
-	[ -r "$GIT_DEFAULT_HOOKS_DIR/pre-commit.precommit.sh" ] && $GIT_DEFAULT_HOOKS_DIR/pre-push.fortune.sh $local_ref $local_sha $remote_ref $remote_sha || exit 1
-done
 
+# 1. Optional: Chain a repo-local hook if one exists in .git/hooks/
+LOCAL_HOOK="$(git rev-parse --git-dir)/hooks/pre-commit"
+if [ -x "$LOCAL_HOOK" ]; then
+    "$LOCAL_HOOK" "$@"
+fi
+
+# 2. Optional: Delegate to 'precommit' like tooling
+for impl in "precommit" "prek"; do
+    script="$GIT_DEFAULT_HOOKS_DIR/pre-commit.$impl.sh"
+    if test -r "$script"; then
+        chmod 700 "$script"
+        $script "$@" || exit 1
+    fi
+done

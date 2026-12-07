@@ -11,13 +11,30 @@
 #   <local ref> <local sha1> <remote ref> <remote sha1>
 #
 
+# Parameters
 remote="$1"
 url="$2"
 
-IFS=' '
-GIT_DEFAULT_HOOKS_DIR="$HOME/.config/git/hooks"
-while read local_ref local_sha remote_ref remote_sha
-do
-	[ -r "$GIT_DEFAULT_HOOKS_DIR/pre-push.fortune.sh" ] && $GIT_DEFAULT_HOOKS_DIR/pre-push.fortune.sh $local_ref $local_sha $remote_ref $remote_sha || exit 1
-done
+# Standard input
+if [ ! -t 0 ]; then
+    STDIN_DATA=$(cat)
+else
+    STDIN_DATA=""
+fi
 
+IFS=' '
+
+# 1. Optional: Chain a repo-local hook if one exists in .git/hooks/
+LOCAL_HOOK="$(git rev-parse --git-dir)/hooks/pre-commit"
+if [ -x "$LOCAL_HOOK" ]; then
+    "$LOCAL_HOOK" "$@" <<< "$STDIN_DATA"
+fi
+
+GIT_DEFAULT_HOOKS_DIR="$HOME/.config/git/hooks"
+for impl in "fortune"; do
+    script="$GIT_DEFAULT_HOOKS_DIR/pre-push.$impl.sh"
+    if test -r "$script"; then
+        chmod 700 "$script"
+        $script "$@" <<< "$STDIN_DATA" || exit 1
+    fi
+done
