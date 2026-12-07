@@ -1,1 +1,5 @@
 Official git hooks documentation: https://github.com/git/git/blob/master/Documentation/githooks.txt
+
+Hook file permmission:
+chmod 700 pre-{commit,push,etc}
+chmod 754 *.sh
