@@ -402,6 +402,8 @@ if is_profile_admin_or_similar; then
     then
         is_cli_priority "optional" && is_macos  && homebrew_brew_install     "multipass"       # Ubuntu's multipass
         is_cli_priority "optional" && is_macos  && homebrew_brew_install     "quickemu"
+        is_cli_priority "optional" && is_macos  && homebrew_brew_install     "lima"            # Run AI Agent in vm
+        is_cli_priority "optional" && is_fedora  && homebrew_brew_install    "lima"
     fi
 
     # ISO
