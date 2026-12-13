@@ -9,13 +9,6 @@ git:
 gui:
   screenMode: 'normal'
   language: 'en'
-keybinding:
-  universal:
-    select: 's' # was '<space>'
-  files:
-    # select: 's' conflicts with
-    stashAllChanges: 's'
-    #viewStashOptions: 'S'
 customCommands:
   # Blame via tig
   - key: b
