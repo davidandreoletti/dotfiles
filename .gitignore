@@ -149,7 +149,7 @@ data.json
 # cheat
 .config/cheat/cheatsheets/community/
 # lazygit
-.config/lazygit/state.yml
+.config/lazygit/state.ym*
 # Alacritty
 .config/alacritty/themes
 # Broot
@@ -313,6 +313,7 @@ Library/Application Support/com.pais.handy/models/*
 Library/Application Support/com.pais.handy/recordings/*
 # llmkube metal-agent
 .config/llmkube/metal-agent/models
+# htop
+.config/htop/htop_history
 # Random
 .cache
-/.config/htop/htop_history
