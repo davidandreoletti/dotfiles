@@ -8,6 +8,8 @@ if is_profile_admin_or_similar; then
     homebrew_brew_tap_install              "boz/repo"
     homebrew_brew_tap_install              "ricardodantas/tap"
     homebrew_brew_tap_install              "defilantech/tap"
+    homebrew_brew_tap_install              "ashhart/tensorfold"
+    homebrew_brew_tap_install              "jundot/omlx"
     homebrew_brew_tap_install              "quickemu-project/quickemu" "https://github.com/quickemu-project/quickemu"
     #homebrew_brew_tap_install              "mopidy/mopidy"
     is_macos  &&  homebrew_brew_tap_install  "saulpw/vd"
@@ -133,8 +135,9 @@ if is_profile_admin_or_similar; then
     # - neovim python package, neovim python bindings are installed by shellrc's neovim plugin
     is_cli_priority "critical" && homebrew_brew_install                  "neovim"
 
-    # Local Large Language Model
-    is_cli_priority "optional" && homebrew_brew_install                  "llama-server"        # Inference engine
+    # Local Large Language Model inference engine
+    is_cli_priority "optional" && homebrew_brew_install                  "omlx"                # Inference engine
+    is_cli_priority "optional" && homebrew_brew_install                  "tensorfold"          # Inference engine
 
     # RSS
     is_cli_priority "optional" && homebrew_brew_install                  "newsboat"            # RSS/Atom reader
