@@ -18,7 +18,7 @@
         "name": "Cancel"
       },
       "transcribe": {
-        "current_binding": "option+s",
+        "current_binding": "option_right+space",
         "default_binding": "option+space",
         "description": "Converts your speech into text.",
         "id": "transcribe",
