@@ -3,11 +3,9 @@ if test -d "$HOME/.rustup/toolchains"; then
     # rustup is updated via homebrew
     # NO need for 'rustup self update'
     #
-    # Only install missing toolchains. `rustup toolchain install` checks for
-    # updates over the network on every call, which made every new shell hit
-    # the network.
+    # Only install missing toolchains
     _rustup_toolchains="$(rustup toolchain list 2>/dev/null)"
-    for name in stable beta nightly; do
+    for name in stable; do # beta nightly
         [[ "$_rustup_toolchains" == *"$name-"* ]] \
             || rustup toolchain install --no-self-update "$name" 1>/dev/null 2>&1
     done
