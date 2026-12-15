@@ -173,7 +173,7 @@
       }
     ],
     "post_process_selected_prompt_id": "default_improve_transcriptions",
-    "recording_retention_period": "never",
+    "recording_retention_period": "days3",
     "reliable_paste": false,
     "selected_channel": null,
     "selected_language": "auto",
