@@ -1,0 +1,1 @@
+alias llmkube_restart_metal_agent='f_llmkube_metal_agent_restart'
