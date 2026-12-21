@@ -556,6 +556,9 @@ if is_profile_admin_or_similar; then
     # Grammer checker
     is_cli_priority "optional" && homebrew_brew_install                  "harper"              # Fast grammar checker
 
+    # Shell/Agent history
+    is_cli_priority "optional" && homebrew_brew_install                  "atuin"               # Search agent activity
+
     # K8s
     is_cli_priority "optional" && is_fedora &&  homebrew_brew_install    "kubectl"             # K8s client only
     is_cli_priority "optional" && is_archl  &&  homebrew_brew_install    "kubectl"
