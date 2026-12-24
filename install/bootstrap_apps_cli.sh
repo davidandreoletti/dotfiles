@@ -507,7 +507,6 @@ if is_profile_admin_or_similar; then
     is_cli_priority "optional" && cargo_install                           "thokr"               # Typing tester
 
     # AI agent/client
-    is_cli_priority "optional" && homebrew_brew_install                  "hermes-agent"        # General purpose harness / historical choice
     is_cli_priority "optional" && homebrew_brew_install                  "opencode"            # Coding harness / good defauts
     is_cli_priority "optional" && homebrew_brew_install                  "pi-coding-agent"     # Experimental harness / lowest context size
 
